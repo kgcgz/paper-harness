@@ -1,0 +1,35 @@
+Figo
+Copyright 2026 Figo Contributors
+
+This product is licensed under the Apache License, Version 2.0 (LICENSE).
+
+It includes or adapts the following third-party works, each under its own
+license, which sits beside it in this repository:
+
+- draw.io viewer and draw.io's MathJax build (figo/vector/drawio/viewer/):
+  Apache License 2.0, (c) JGraph Ltd and The MathJax Consortium.
+- marked 12.0.2 (figo/web/static/vendor/marked.min.js), the web page's
+  Markdown renderer: MIT License, (c) Christopher Jeffrey and contributors;
+  see marked.LICENSE.md beside it.
+- The poster templates and parts of the poster task (figo/poster/) are
+  ported from ResearchStudio-Reel's paper2poster and paper2assets
+  (github.com/microsoft/ResearchStudio): MIT License.
+- Fonts (figo/fonts/data/): TeX Gyre Termes and Latin Modern (GUST Font
+  License), Arimo, Carlito, and Inter (SIL Open Font License 1.1), DejaVu Sans
+  (Bitstream Vera license). See figo/fonts/data/README.md.
+- Formula fonts the full Docker image downloads at build time
+  (docker/formula-fonts.tsv, from TeX Live 2024's archive, each checked by
+  SHA-256; not stored in this repository, but shipped in the full image):
+  STIX Two 2.12 and Libertinus
+  7.051 (SIL Open Font License 1.1), New Computer Modern 7.0.1 (GUST Font
+  License).
+- Icons (icons/): curated from Tabler, Material Design Icons, Fluent Emoji,
+  Lucide, IconPark, Carbon, Health Icons, Logos, Simple Icons, and Bioicons,
+  under MIT, Apache-2.0, ISC, CC0-1.0, CC-BY-3.0, and CC-BY-4.0. Each icon's
+  set, author, license, and source are recorded in icons/index.json.
+- Agent skills (.agents/skills/, .claude/skills/): brave-search and
+  browser-tools, MIT License, (c) Mario Zechner (badlogic/pi-skills);
+  diagnose-run, handoff, grill-me, codebase-design, prototype, and
+  writing-for-agents adapted from Matt Pocock's skills, MIT License, (c) Matt
+  Pocock; find-skills adapted from vercel-labs/skills, MIT License, (c)
+  Vercel, Inc. Each skill's LICENSE sits in its folder.

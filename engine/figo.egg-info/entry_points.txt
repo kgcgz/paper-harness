@@ -1,0 +1,4 @@
+[console_scripts]
+agy-figo = agy_figo.cli:main
+figo = figo.cli.main:main
+figo-mcp = agy_figo.mcp_server:main

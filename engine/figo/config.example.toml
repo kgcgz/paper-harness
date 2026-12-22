@@ -1,0 +1,57 @@
+# figo configuration: copy to config.toml (git ignores it) and fill in your keys.
+# Every key below is optional unless marked required. See docs/design.md §16.
+
+[image]
+# Layout directions each image model draws; candidates = models x directions (at most 6).
+directions = 4
+# The figure's width/height, e.g. "16:9"; without it you are asked.
+aspect = "16:9"
+# Ratios you may choose from; a Gemini model limits these to its own tiers.
+# aspects = ["1:1", "4:3", "16:9", "21:9"]
+
+# One table per image model (required: at least one). Two are set up: Nano
+# Banana Pro draws by default; Nano Banana 3 waits with enabled = false.
+# `figo image use <model>` (pi: /figo-Imager use) switches. Both together
+# draw twice the candidates, so they need directions = 3 or fewer.
+[[image.models]]
+api = "gemini"                            # "gemini" (the default) or "openai" (gpt-image)
+base_url = "https://generativelanguage.googleapis.com/v1beta"
+model = "gemini-3-pro-image"              # Nano Banana Pro
+size = "2K"                               # 1K, 2K, or 4K
+api_key = ""                              # or key_env = "NAME" to read it from the environment
+
+[[image.models]]
+api = "gemini"
+base_url = "https://generativelanguage.googleapis.com/v1beta"
+model = "gemini-nano-banana-3"            # Nano Banana 3
+size = "2K"
+api_key = ""
+enabled = false                           # kept, draws nothing until `figo image use` picks it
+
+# Fallback endpoints, tried in order when a model's own requests fail (HTTP 429,
+# a timeout, a relay down). Name only what differs, usually the relay and its
+# key; api, model, size, and quality come from the first model.
+# [[image.fallbacks]]
+# base_url = "https://another-relay.example/v1beta"
+# api_key = ""
+
+# The image models of /figo-edit (docs/edit.md): gpt-image (api = "openai", the
+# default here) or Gemini (api = "gemini"); only the regions of the plan you
+# confirm are pasted back. `figo editer use` (pi: /figo-Editer use) switches.
+#[[edit.models]]
+#base_url = "https://api.openai.com/v1"
+#model = "gpt-image-2"
+#api_key = "..."
+
+[font]
+# The font set for formulas; tex-gyre-termes matches the figure's text face.
+set = "tex-gyre-termes"
+
+# The judge (`figo/judge.py`; `figo library label` / `analyze`, `poster label` /
+# `analyze`, `figo doctor`): a model from another vendor than the image model,
+# with a key of its own.
+# [[judges]]
+# api = "openai"                          # OpenAI-compatible /chat/completions, or "gemini"
+# base_url = "https://api.openai.com/v1"
+# model = "gpt-5"
+# api_key = ""

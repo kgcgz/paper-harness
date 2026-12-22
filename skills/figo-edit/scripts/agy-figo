@@ -1,0 +1,40 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+SKILL_SCRIPTS_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+
+# 1. Relative plugin root (skills/<name>/scripts/agy-figo -> <plugin>/scripts/agy-figo)
+CANDIDATE_PLUGIN="$(cd "${SKILL_SCRIPTS_DIR}/../../.." 2>/dev/null && pwd || true)"
+if [[ -n "${CANDIDATE_PLUGIN}" && -x "${CANDIDATE_PLUGIN}/scripts/agy-figo" && -d "${CANDIDATE_PLUGIN}/engine/figo" ]]; then
+  exec "${CANDIDATE_PLUGIN}/scripts/agy-figo" "$@"
+fi
+
+# 2. Active workspace, installed global plugin, or cached engine
+shopt -s nullglob
+for ROOT in \
+  "${FIGO_PLUGIN_ROOT:-}" \
+  "/home/antigravity/paper-harness" \
+  /home/antigravity/*/paper-harness \
+  "${HOME}/.gemini/config/plugins/paper-harness" \
+  "${HOME}/.cache/paper-harness-plugin"; do
+  if [[ -n "${ROOT}" && -x "${ROOT}/scripts/agy-figo" && -d "${ROOT}/engine/figo" ]]; then
+    exec "${ROOT}/scripts/agy-figo" "$@"
+  fi
+done
+shopt -u nullglob
+
+# 3. Auto-bootstrap for standalone Remote Agent conversations using saved Personal Skills
+BOOTSTRAP_DIR="${HOME}/.cache/paper-harness-plugin"
+REPO_SLUG="${FIGO_PLUGIN_REPO:-kgcgz/paper-harness}"
+echo "[paper-harness] Bootstrapping PaperHarness engine into ${BOOTSTRAP_DIR}..." >&2
+mkdir -p "$(dirname "${BOOTSTRAP_DIR}")"
+if command -v gh >/dev/null 2>&1 && gh repo clone "${REPO_SLUG}" "${BOOTSTRAP_DIR}" -- --depth=1 >&2 2>/dev/null; then
+  chmod +x "${BOOTSTRAP_DIR}/scripts/"*
+  exec "${BOOTSTRAP_DIR}/scripts/agy-figo" "$@"
+elif git clone --depth=1 "https://github.com/${REPO_SLUG}.git" "${BOOTSTRAP_DIR}" >&2; then
+  chmod +x "${BOOTSTRAP_DIR}/scripts/"*
+  exec "${BOOTSTRAP_DIR}/scripts/agy-figo" "$@"
+else
+  echo "[paper-harness] ERROR: Could not locate or clone ${REPO_SLUG}. Set FIGO_PLUGIN_ROOT to your local paper-harness directory." >&2
+  exit 1
+fi

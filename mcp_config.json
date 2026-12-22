@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "figo": {
+      "command": "bash",
+      "args": ["${PLUGIN_ROOT}/scripts/figo-mcp"],
+      "env": {
+        "FIGO_CACHE_DIR": "${PLUGIN_DATA}/cache"
+      }
+    }
+  }
+}

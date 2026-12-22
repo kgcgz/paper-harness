@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+PLUGIN_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd)"
+ENGINE_DIR="${PLUGIN_ROOT}/engine"
+
+if [[ -w "${ENGINE_DIR}" ]]; then
+  VENV_DIR="${ENGINE_DIR}/.venv"
+else
+  VENV_DIR="${PLUGIN_DATA:-${HOME}/.cache/paper-harness}/.venv"
+fi
+
+if [[ ! -x "${VENV_DIR}/bin/python" ]]; then
+  "${SCRIPT_DIR}/setup-env.sh"
+fi
+
+if [[ -z "${FIGO_HOME:-}" ]]; then
+  if [[ -n "${PLUGIN_DATA:-}" ]]; then
+    export FIGO_HOME="${PLUGIN_DATA}"
+  elif [[ -w "${PWD}" ]]; then
+    export FIGO_HOME="${PWD}"
+  else
+    export FIGO_HOME="${HOME}/.figo"
+  fi
+fi
+
+exec "${VENV_DIR}/bin/python" -m agy_figo.mcp_server "$@"

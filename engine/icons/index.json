@@ -1,0 +1,4276 @@
+[
+  {
+    "ref": "tabler/snowflake",
+    "set": "tabler",
+    "name": "snowflake",
+    "aliases": [
+      "frozen",
+      "snowflake",
+      "fixed weights",
+      "not trained"
+    ],
+    "category": "frozen",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#snowflake",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/snowflake",
+    "set": "mdi",
+    "name": "snowflake",
+    "aliases": [
+      "frozen",
+      "snowflake",
+      "fixed weights",
+      "not trained",
+      "power-hibernate"
+    ],
+    "category": "frozen",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#snowflake",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/snowflake",
+    "set": "fluent-emoji-flat",
+    "name": "snowflake",
+    "aliases": [
+      "frozen",
+      "snowflake",
+      "fixed weights",
+      "not trained"
+    ],
+    "category": "frozen",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#snowflake",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/flame",
+    "set": "tabler",
+    "name": "flame",
+    "aliases": [
+      "trainable",
+      "flame",
+      "fire",
+      "fine-tuned",
+      "updated"
+    ],
+    "category": "trainable",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#flame",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/fire",
+    "set": "mdi",
+    "name": "fire",
+    "aliases": [
+      "trainable",
+      "flame",
+      "fire",
+      "fine-tuned",
+      "updated",
+      "flame",
+      "gas",
+      "hot",
+      "natural-gas",
+      "whatshot"
+    ],
+    "category": "trainable",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#fire",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/fire",
+    "set": "fluent-emoji-flat",
+    "name": "fire",
+    "aliases": [
+      "trainable",
+      "flame",
+      "fire",
+      "fine-tuned",
+      "updated"
+    ],
+    "category": "trainable",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#fire",
+    "recolor": false
+  },
+  {
+    "ref": "bioicons/neural-network-1",
+    "set": "bioicons",
+    "name": "neural-network-1",
+    "aliases": [
+      "neural network",
+      "network",
+      "model",
+      "layers",
+      "deep learning"
+    ],
+    "category": "neural network",
+    "license": "cc-0",
+    "author": "Simon Dürr",
+    "url": "https://github.com/duerrsimon/bioicons/blob/30f1dd71314bf99d22668318769e5f91834660ee/static/icons/cc-0/Machine_Learning/Simon_D%C3%BCrr/neural-network-1.svg",
+    "recolor": false
+  },
+  {
+    "ref": "carbon/machine-learning-model",
+    "set": "carbon",
+    "name": "machine-learning-model",
+    "aliases": [
+      "neural network",
+      "network",
+      "model",
+      "layers",
+      "deep learning"
+    ],
+    "category": "neural network",
+    "license": "Apache-2.0",
+    "author": "IBM",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/carbon@1.2.30/icons.json#machine-learning-model",
+    "recolor": true
+  },
+  {
+    "ref": "tabler/brain",
+    "set": "tabler",
+    "name": "brain",
+    "aliases": [
+      "brain",
+      "intelligence",
+      "reasoning",
+      "cognition"
+    ],
+    "category": "brain",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#brain",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/brain",
+    "set": "mdi",
+    "name": "brain",
+    "aliases": [
+      "brain",
+      "intelligence",
+      "reasoning",
+      "cognition"
+    ],
+    "category": "brain",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#brain",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/brain",
+    "set": "fluent-emoji-flat",
+    "name": "brain",
+    "aliases": [
+      "brain",
+      "intelligence",
+      "reasoning",
+      "cognition"
+    ],
+    "category": "brain",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#brain",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/message-chatbot",
+    "set": "tabler",
+    "name": "message-chatbot",
+    "aliases": [
+      "llm",
+      "language model",
+      "chatbot",
+      "assistant",
+      "ai"
+    ],
+    "category": "language model",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#message-chatbot",
+    "recolor": true
+  },
+  {
+    "ref": "lucide/cpu-ai",
+    "set": "lucide",
+    "name": "cpu-ai",
+    "aliases": [
+      "llm",
+      "language model",
+      "chatbot",
+      "assistant",
+      "ai"
+    ],
+    "category": "language model",
+    "license": "ISC",
+    "author": "Lucide Contributors",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/lucide@1.2.157/icons.json#cpu-ai",
+    "recolor": true
+  },
+  {
+    "ref": "bioicons/ai-head",
+    "set": "bioicons",
+    "name": "ai-head",
+    "aliases": [
+      "llm",
+      "language model",
+      "chatbot",
+      "assistant",
+      "ai"
+    ],
+    "category": "language model",
+    "license": "cc-0",
+    "author": "OpenClipart",
+    "url": "https://github.com/duerrsimon/bioicons/blob/30f1dd71314bf99d22668318769e5f91834660ee/static/icons/cc-0/Machine_Learning/OpenClipart/ai-head.svg",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/gpu",
+    "set": "tabler",
+    "name": "gpu",
+    "aliases": [
+      "gpu",
+      "chip",
+      "hardware",
+      "accelerator",
+      "compute"
+    ],
+    "category": "gpu",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#gpu",
+    "recolor": true
+  },
+  {
+    "ref": "carbon/chip",
+    "set": "carbon",
+    "name": "chip",
+    "aliases": [
+      "gpu",
+      "chip",
+      "hardware",
+      "accelerator",
+      "compute"
+    ],
+    "category": "gpu",
+    "license": "Apache-2.0",
+    "author": "IBM",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/carbon@1.2.30/icons.json#chip",
+    "recolor": true
+  },
+  {
+    "ref": "bioicons/nvidia-gpu",
+    "set": "bioicons",
+    "name": "nvidia-gpu",
+    "aliases": [
+      "gpu",
+      "chip",
+      "hardware",
+      "accelerator",
+      "compute"
+    ],
+    "category": "gpu",
+    "license": "cc-0",
+    "author": "Simon Dürr",
+    "url": "https://github.com/duerrsimon/bioicons/blob/30f1dd71314bf99d22668318769e5f91834660ee/static/icons/cc-0/Computer_hardware/Simon_D%C3%BCrr/nvidia-gpu.svg",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/server",
+    "set": "tabler",
+    "name": "server",
+    "aliases": [
+      "server",
+      "cluster",
+      "backend",
+      "compute node"
+    ],
+    "category": "server",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#server",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/server",
+    "set": "mdi",
+    "name": "server",
+    "aliases": [
+      "server",
+      "cluster",
+      "backend",
+      "compute node"
+    ],
+    "category": "server",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#server",
+    "recolor": true
+  },
+  {
+    "ref": "icon-park/data-server",
+    "set": "icon-park",
+    "name": "data-server",
+    "aliases": [
+      "server",
+      "cluster",
+      "backend",
+      "compute node"
+    ],
+    "category": "server",
+    "license": "Apache-2.0",
+    "author": "ByteDance",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/icon-park@1.2.4/icons.json#data-server",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/cloud",
+    "set": "tabler",
+    "name": "cloud",
+    "aliases": [
+      "cloud",
+      "online service"
+    ],
+    "category": "cloud",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#cloud",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/cloud",
+    "set": "mdi",
+    "name": "cloud",
+    "aliases": [
+      "cloud",
+      "online service",
+      "wb-cloudy"
+    ],
+    "category": "cloud",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#cloud",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/cloud",
+    "set": "fluent-emoji-flat",
+    "name": "cloud",
+    "aliases": [
+      "cloud",
+      "online service"
+    ],
+    "category": "cloud",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#cloud",
+    "recolor": false
+  },
+  {
+    "ref": "lucide/cog",
+    "set": "lucide",
+    "name": "cog",
+    "aliases": [
+      "settings",
+      "gear",
+      "configuration",
+      "parameters",
+      "hyperparameters"
+    ],
+    "category": "settings",
+    "license": "ISC",
+    "author": "Lucide Contributors",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/lucide@1.2.157/icons.json#cog",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/cog",
+    "set": "mdi",
+    "name": "cog",
+    "aliases": [
+      "settings",
+      "gear",
+      "configuration",
+      "parameters",
+      "hyperparameters",
+      "gear",
+      "settings"
+    ],
+    "category": "settings",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#cog",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/gear",
+    "set": "fluent-emoji-flat",
+    "name": "gear",
+    "aliases": [
+      "settings",
+      "gear",
+      "configuration",
+      "parameters",
+      "hyperparameters"
+    ],
+    "category": "settings",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#gear",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/target",
+    "set": "tabler",
+    "name": "target",
+    "aliases": [
+      "target",
+      "goal",
+      "objective",
+      "loss"
+    ],
+    "category": "target",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#target",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/bullseye-arrow",
+    "set": "mdi",
+    "name": "bullseye-arrow",
+    "aliases": [
+      "target",
+      "goal",
+      "objective",
+      "loss",
+      "target-arrow"
+    ],
+    "category": "target",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#bullseye-arrow",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/bullseye",
+    "set": "fluent-emoji-flat",
+    "name": "bullseye",
+    "aliases": [
+      "target",
+      "goal",
+      "objective",
+      "loss"
+    ],
+    "category": "target",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#bullseye",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/trophy",
+    "set": "tabler",
+    "name": "trophy",
+    "aliases": [
+      "reward",
+      "trophy",
+      "score",
+      "win"
+    ],
+    "category": "reward",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#trophy",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/trophy",
+    "set": "mdi",
+    "name": "trophy",
+    "aliases": [
+      "reward",
+      "trophy",
+      "score",
+      "win",
+      "achievement"
+    ],
+    "category": "reward",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#trophy",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/trophy",
+    "set": "fluent-emoji-flat",
+    "name": "trophy",
+    "aliases": [
+      "reward",
+      "trophy",
+      "score",
+      "win"
+    ],
+    "category": "reward",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#trophy",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/circle-check",
+    "set": "tabler",
+    "name": "circle-check",
+    "aliases": [
+      "correct",
+      "check",
+      "valid",
+      "success",
+      "accept"
+    ],
+    "category": "correct",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#circle-check",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/check-circle",
+    "set": "mdi",
+    "name": "check-circle",
+    "aliases": [
+      "correct",
+      "check",
+      "valid",
+      "success",
+      "accept",
+      "success-circle",
+      "tick-circle"
+    ],
+    "category": "correct",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#check-circle",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/check-mark-button",
+    "set": "fluent-emoji-flat",
+    "name": "check-mark-button",
+    "aliases": [
+      "correct",
+      "check",
+      "valid",
+      "success",
+      "accept"
+    ],
+    "category": "correct",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#check-mark-button",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/circle-x",
+    "set": "tabler",
+    "name": "circle-x",
+    "aliases": [
+      "wrong",
+      "cross",
+      "invalid",
+      "fail",
+      "reject"
+    ],
+    "category": "wrong",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#circle-x",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/close-circle",
+    "set": "mdi",
+    "name": "close-circle",
+    "aliases": [
+      "wrong",
+      "cross",
+      "invalid",
+      "fail",
+      "reject",
+      "cancel-circle",
+      "clear-circle",
+      "cross-circle",
+      "multiply-circle",
+      "remove-circle"
+    ],
+    "category": "wrong",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#close-circle",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/cross-mark",
+    "set": "fluent-emoji-flat",
+    "name": "cross-mark",
+    "aliases": [
+      "wrong",
+      "cross",
+      "invalid",
+      "fail",
+      "reject"
+    ],
+    "category": "wrong",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#cross-mark",
+    "recolor": false
+  },
+  {
+    "ref": "carbon/warning-alt",
+    "set": "carbon",
+    "name": "warning-alt",
+    "aliases": [
+      "warning",
+      "alert",
+      "risk",
+      "error"
+    ],
+    "category": "warning",
+    "license": "Apache-2.0",
+    "author": "IBM",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/carbon@1.2.30/icons.json#warning-alt",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/alert",
+    "set": "mdi",
+    "name": "alert",
+    "aliases": [
+      "warning",
+      "alert",
+      "risk",
+      "error",
+      "report-problem",
+      "warning"
+    ],
+    "category": "warning",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#alert",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/warning",
+    "set": "fluent-emoji-flat",
+    "name": "warning",
+    "aliases": [
+      "warning",
+      "alert",
+      "risk",
+      "error"
+    ],
+    "category": "warning",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#warning",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/lock",
+    "set": "tabler",
+    "name": "lock",
+    "aliases": [
+      "lock",
+      "privacy",
+      "secure",
+      "encrypted",
+      "padlock"
+    ],
+    "category": "lock",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#lock",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/lock",
+    "set": "mdi",
+    "name": "lock",
+    "aliases": [
+      "lock",
+      "privacy",
+      "secure",
+      "encrypted",
+      "padlock",
+      "encryption",
+      "https",
+      "password",
+      "protected",
+      "secure"
+    ],
+    "category": "lock",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#lock",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/locked",
+    "set": "fluent-emoji-flat",
+    "name": "locked",
+    "aliases": [
+      "lock",
+      "privacy",
+      "secure",
+      "encrypted",
+      "padlock"
+    ],
+    "category": "lock",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#locked",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/shield",
+    "set": "tabler",
+    "name": "shield",
+    "aliases": [
+      "safety",
+      "shield",
+      "guard",
+      "protection",
+      "defense"
+    ],
+    "category": "safety",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#shield",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/shield",
+    "set": "mdi",
+    "name": "shield",
+    "aliases": [
+      "safety",
+      "shield",
+      "guard",
+      "protection",
+      "defense"
+    ],
+    "category": "safety",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#shield",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/shield",
+    "set": "fluent-emoji-flat",
+    "name": "shield",
+    "aliases": [
+      "safety",
+      "shield",
+      "guard",
+      "protection",
+      "defense"
+    ],
+    "category": "safety",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#shield",
+    "recolor": false
+  },
+  {
+    "ref": "carbon/document",
+    "set": "carbon",
+    "name": "document",
+    "aliases": [
+      "document",
+      "paper",
+      "report",
+      "page",
+      "text file"
+    ],
+    "category": "document",
+    "license": "Apache-2.0",
+    "author": "IBM",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/carbon@1.2.30/icons.json#document",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/file-document",
+    "set": "mdi",
+    "name": "file-document",
+    "aliases": [
+      "document",
+      "paper",
+      "report",
+      "page",
+      "text file",
+      "file-text"
+    ],
+    "category": "document",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#file-document",
+    "recolor": true
+  },
+  {
+    "ref": "bioicons/document",
+    "set": "bioicons",
+    "name": "document",
+    "aliases": [
+      "document",
+      "paper",
+      "report",
+      "page",
+      "text file"
+    ],
+    "category": "document",
+    "license": "cc-0",
+    "author": "OpenClipart",
+    "url": "https://github.com/duerrsimon/bioicons/blob/30f1dd71314bf99d22668318769e5f91834660ee/static/icons/cc-0/General_items/OpenClipart/Document.svg",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/file",
+    "set": "tabler",
+    "name": "file",
+    "aliases": [
+      "file",
+      "data file"
+    ],
+    "category": "file",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#file",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/file",
+    "set": "mdi",
+    "name": "file",
+    "aliases": [
+      "file",
+      "data file",
+      "draft",
+      "insert-drive-file",
+      "paper"
+    ],
+    "category": "file",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#file",
+    "recolor": true
+  },
+  {
+    "ref": "tabler/folder",
+    "set": "tabler",
+    "name": "folder",
+    "aliases": [
+      "folder",
+      "directory",
+      "collection"
+    ],
+    "category": "folder",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#folder",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/folder",
+    "set": "mdi",
+    "name": "folder",
+    "aliases": [
+      "folder",
+      "directory",
+      "collection"
+    ],
+    "category": "folder",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#folder",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/file-folder",
+    "set": "fluent-emoji-flat",
+    "name": "file-folder",
+    "aliases": [
+      "folder",
+      "directory",
+      "collection"
+    ],
+    "category": "folder",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#file-folder",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/book",
+    "set": "tabler",
+    "name": "book",
+    "aliases": [
+      "book",
+      "knowledge",
+      "textbook",
+      "corpus"
+    ],
+    "category": "book",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#book",
+    "recolor": true
+  },
+  {
+    "ref": "lucide/book",
+    "set": "lucide",
+    "name": "book",
+    "aliases": [
+      "book",
+      "knowledge",
+      "textbook",
+      "corpus"
+    ],
+    "category": "book",
+    "license": "ISC",
+    "author": "Lucide Contributors",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/lucide@1.2.157/icons.json#book",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/books",
+    "set": "fluent-emoji-flat",
+    "name": "books",
+    "aliases": [
+      "book",
+      "knowledge",
+      "textbook",
+      "corpus"
+    ],
+    "category": "book",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#books",
+    "recolor": false
+  },
+  {
+    "ref": "lucide/text",
+    "set": "lucide",
+    "name": "text",
+    "aliases": [
+      "text",
+      "prompt",
+      "paragraph",
+      "caption",
+      "instruction"
+    ],
+    "category": "text",
+    "license": "ISC",
+    "author": "Lucide Contributors",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/lucide@1.2.157/icons.json#text",
+    "recolor": true
+  },
+  {
+    "ref": "tabler/file-text",
+    "set": "tabler",
+    "name": "file-text",
+    "aliases": [
+      "text",
+      "prompt",
+      "paragraph",
+      "caption",
+      "instruction"
+    ],
+    "category": "text",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#file-text",
+    "recolor": true
+  },
+  {
+    "ref": "tabler/table",
+    "set": "tabler",
+    "name": "table",
+    "aliases": [
+      "table",
+      "spreadsheet",
+      "tabular data"
+    ],
+    "category": "table",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#table",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/table",
+    "set": "mdi",
+    "name": "table",
+    "aliases": [
+      "table",
+      "spreadsheet",
+      "tabular data"
+    ],
+    "category": "table",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#table",
+    "recolor": true
+  },
+  {
+    "ref": "icon-park/table",
+    "set": "icon-park",
+    "name": "table",
+    "aliases": [
+      "table",
+      "spreadsheet",
+      "tabular data"
+    ],
+    "category": "table",
+    "license": "Apache-2.0",
+    "author": "ByteDance",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/icon-park@1.2.4/icons.json#table",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/database",
+    "set": "tabler",
+    "name": "database",
+    "aliases": [
+      "database",
+      "dataset",
+      "storage",
+      "memory bank",
+      "knowledge base"
+    ],
+    "category": "database",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#database",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/database",
+    "set": "mdi",
+    "name": "database",
+    "aliases": [
+      "database",
+      "dataset",
+      "storage",
+      "memory bank",
+      "knowledge base",
+      "storage"
+    ],
+    "category": "database",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#database",
+    "recolor": true
+  },
+  {
+    "ref": "bioicons/database-colored",
+    "set": "bioicons",
+    "name": "database-colored",
+    "aliases": [
+      "database",
+      "dataset",
+      "storage",
+      "memory bank",
+      "knowledge base"
+    ],
+    "category": "database",
+    "license": "cc-0",
+    "author": "OpenClipart",
+    "url": "https://github.com/duerrsimon/bioicons/blob/30f1dd71314bf99d22668318769e5f91834660ee/static/icons/cc-0/Molecular_modelling/OpenClipart/database-colored.svg",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/photo",
+    "set": "tabler",
+    "name": "photo",
+    "aliases": [
+      "image",
+      "picture",
+      "photo",
+      "visual input"
+    ],
+    "category": "image",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#photo",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/image",
+    "set": "mdi",
+    "name": "image",
+    "aliases": [
+      "image",
+      "picture",
+      "photo",
+      "visual input",
+      "insert-photo"
+    ],
+    "category": "image",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#image",
+    "recolor": true
+  },
+  {
+    "ref": "bioicons/image",
+    "set": "bioicons",
+    "name": "image",
+    "aliases": [
+      "image",
+      "picture",
+      "photo",
+      "visual input"
+    ],
+    "category": "image",
+    "license": "cc-0",
+    "author": "OpenClipart",
+    "url": "https://github.com/duerrsimon/bioicons/blob/30f1dd71314bf99d22668318769e5f91834660ee/static/icons/cc-0/General_items/OpenClipart/Image.svg",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/camera",
+    "set": "tabler",
+    "name": "camera",
+    "aliases": [
+      "camera",
+      "capture",
+      "sensor",
+      "observation"
+    ],
+    "category": "camera",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#camera",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/camera",
+    "set": "mdi",
+    "name": "camera",
+    "aliases": [
+      "camera",
+      "capture",
+      "sensor",
+      "observation",
+      "camera-alt",
+      "local-see",
+      "photo-camera",
+      "photography"
+    ],
+    "category": "camera",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#camera",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/camera",
+    "set": "fluent-emoji-flat",
+    "name": "camera",
+    "aliases": [
+      "camera",
+      "capture",
+      "sensor",
+      "observation"
+    ],
+    "category": "camera",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#camera",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/video",
+    "set": "tabler",
+    "name": "video",
+    "aliases": [
+      "video",
+      "clip",
+      "frames",
+      "movie"
+    ],
+    "category": "video",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#video",
+    "recolor": true
+  },
+  {
+    "ref": "tabler/movie",
+    "set": "tabler",
+    "name": "movie",
+    "aliases": [
+      "video",
+      "clip",
+      "frames",
+      "movie"
+    ],
+    "category": "video",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#movie",
+    "recolor": true
+  },
+  {
+    "ref": "icon-park/video-one",
+    "set": "icon-park",
+    "name": "video-one",
+    "aliases": [
+      "video",
+      "clip",
+      "frames",
+      "movie"
+    ],
+    "category": "video",
+    "license": "Apache-2.0",
+    "author": "ByteDance",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/icon-park@1.2.4/icons.json#video-one",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/waveform",
+    "set": "tabler",
+    "name": "waveform",
+    "aliases": [
+      "audio",
+      "sound",
+      "waveform",
+      "speech",
+      "signal"
+    ],
+    "category": "audio",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#waveform",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/waveform",
+    "set": "mdi",
+    "name": "waveform",
+    "aliases": [
+      "audio",
+      "sound",
+      "waveform",
+      "speech",
+      "signal"
+    ],
+    "category": "audio",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#waveform",
+    "recolor": true
+  },
+  {
+    "ref": "lucide/audio-waveform",
+    "set": "lucide",
+    "name": "audio-waveform",
+    "aliases": [
+      "audio",
+      "sound",
+      "waveform",
+      "speech",
+      "signal"
+    ],
+    "category": "audio",
+    "license": "ISC",
+    "author": "Lucide Contributors",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/lucide@1.2.157/icons.json#audio-waveform",
+    "recolor": true
+  },
+  {
+    "ref": "tabler/microphone",
+    "set": "tabler",
+    "name": "microphone",
+    "aliases": [
+      "microphone",
+      "voice",
+      "speech input"
+    ],
+    "category": "microphone",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#microphone",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/microphone",
+    "set": "mdi",
+    "name": "microphone",
+    "aliases": [
+      "microphone",
+      "voice",
+      "speech input",
+      "keyboard-voice"
+    ],
+    "category": "microphone",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#microphone",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/studio-microphone",
+    "set": "fluent-emoji-flat",
+    "name": "studio-microphone",
+    "aliases": [
+      "microphone",
+      "voice",
+      "speech input"
+    ],
+    "category": "microphone",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#studio-microphone",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/volume",
+    "set": "tabler",
+    "name": "volume",
+    "aliases": [
+      "speaker",
+      "speech output",
+      "volume"
+    ],
+    "category": "speaker",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#volume",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/volume",
+    "set": "mdi",
+    "name": "volume",
+    "aliases": [
+      "speaker",
+      "speech output",
+      "volume"
+    ],
+    "category": "speaker",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#volume",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/speaker-high-volume",
+    "set": "fluent-emoji-flat",
+    "name": "speaker-high-volume",
+    "aliases": [
+      "speaker",
+      "speech output",
+      "volume"
+    ],
+    "category": "speaker",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#speaker-high-volume",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/chart-scatter-3d",
+    "set": "tabler",
+    "name": "chart-scatter-3d",
+    "aliases": [
+      "point cloud",
+      "lidar",
+      "3d points",
+      "scan"
+    ],
+    "category": "point cloud",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#chart-scatter-3d",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/scatter-plot",
+    "set": "mdi",
+    "name": "scatter-plot",
+    "aliases": [
+      "point cloud",
+      "lidar",
+      "3d points",
+      "scan"
+    ],
+    "category": "point cloud",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#scatter-plot",
+    "recolor": true
+  },
+  {
+    "ref": "tabler/cube",
+    "set": "tabler",
+    "name": "cube",
+    "aliases": [
+      "3d",
+      "cube",
+      "object",
+      "mesh",
+      "shape"
+    ],
+    "category": "3d object",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#cube",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/cube",
+    "set": "mdi",
+    "name": "cube",
+    "aliases": [
+      "3d",
+      "cube",
+      "object",
+      "mesh",
+      "shape"
+    ],
+    "category": "3d object",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#cube",
+    "recolor": true
+  },
+  {
+    "ref": "tabler/map-pin",
+    "set": "tabler",
+    "name": "map-pin",
+    "aliases": [
+      "location",
+      "map pin",
+      "place",
+      "position"
+    ],
+    "category": "location",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#map-pin",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/map-marker",
+    "set": "mdi",
+    "name": "map-marker",
+    "aliases": [
+      "location",
+      "map pin",
+      "place",
+      "position",
+      "address-marker",
+      "location",
+      "location-on",
+      "place",
+      "room"
+    ],
+    "category": "location",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#map-marker",
+    "recolor": true
+  },
+  {
+    "ref": "tabler/map",
+    "set": "tabler",
+    "name": "map",
+    "aliases": [
+      "map",
+      "navigation",
+      "route"
+    ],
+    "category": "map",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#map",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/map",
+    "set": "mdi",
+    "name": "map",
+    "aliases": [
+      "map",
+      "navigation",
+      "route"
+    ],
+    "category": "map",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#map",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/world-map",
+    "set": "fluent-emoji-flat",
+    "name": "world-map",
+    "aliases": [
+      "map",
+      "navigation",
+      "route"
+    ],
+    "category": "map",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#world-map",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/globe",
+    "set": "tabler",
+    "name": "globe",
+    "aliases": [
+      "web",
+      "internet",
+      "globe",
+      "world"
+    ],
+    "category": "web",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#globe",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/web",
+    "set": "mdi",
+    "name": "web",
+    "aliases": [
+      "web",
+      "internet",
+      "globe",
+      "world",
+      "internet",
+      "world-wide-web"
+    ],
+    "category": "web",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#web",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/globe-showing-europe-africa",
+    "set": "fluent-emoji-flat",
+    "name": "globe-showing-europe-africa",
+    "aliases": [
+      "web",
+      "internet",
+      "globe",
+      "world"
+    ],
+    "category": "web",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#globe-showing-europe-africa",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/code",
+    "set": "tabler",
+    "name": "code",
+    "aliases": [
+      "code",
+      "program",
+      "software",
+      "script"
+    ],
+    "category": "code",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#code",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/code-json",
+    "set": "mdi",
+    "name": "code-json",
+    "aliases": [
+      "code",
+      "program",
+      "software",
+      "script",
+      "json"
+    ],
+    "category": "code",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#code-json",
+    "recolor": true
+  },
+  {
+    "ref": "tabler/terminal-2",
+    "set": "tabler",
+    "name": "terminal-2",
+    "aliases": [
+      "terminal",
+      "command line",
+      "shell",
+      "console"
+    ],
+    "category": "terminal",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#terminal-2",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/console",
+    "set": "mdi",
+    "name": "console",
+    "aliases": [
+      "terminal",
+      "command line",
+      "shell",
+      "console",
+      "terminal"
+    ],
+    "category": "terminal",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#console",
+    "recolor": true
+  },
+  {
+    "ref": "logos/terminal",
+    "set": "logos",
+    "name": "terminal",
+    "aliases": [
+      "terminal",
+      "command line",
+      "shell",
+      "console"
+    ],
+    "category": "terminal",
+    "license": "CC0-1.0",
+    "author": "Gil Barbara",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/logos@1.2.20/icons.json#terminal",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/chart-bar",
+    "set": "tabler",
+    "name": "chart-bar",
+    "aliases": [
+      "chart",
+      "bar chart",
+      "statistics",
+      "results",
+      "histogram"
+    ],
+    "category": "bar chart",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#chart-bar",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/chart-bar",
+    "set": "mdi",
+    "name": "chart-bar",
+    "aliases": [
+      "chart",
+      "bar chart",
+      "statistics",
+      "results",
+      "histogram",
+      "graph-bar",
+      "report-bar",
+      "widget-bar"
+    ],
+    "category": "bar chart",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#chart-bar",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/bar-chart",
+    "set": "fluent-emoji-flat",
+    "name": "bar-chart",
+    "aliases": [
+      "chart",
+      "bar chart",
+      "statistics",
+      "results",
+      "histogram"
+    ],
+    "category": "bar chart",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#bar-chart",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/chart-line",
+    "set": "tabler",
+    "name": "chart-line",
+    "aliases": [
+      "line chart",
+      "curve",
+      "trend",
+      "plot",
+      "performance"
+    ],
+    "category": "line chart",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#chart-line",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/chart-line",
+    "set": "mdi",
+    "name": "chart-line",
+    "aliases": [
+      "line chart",
+      "curve",
+      "trend",
+      "plot",
+      "performance",
+      "graph-line",
+      "report-line",
+      "widget-line"
+    ],
+    "category": "line chart",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#chart-line",
+    "recolor": true
+  },
+  {
+    "ref": "icon-park/chart-line-area",
+    "set": "icon-park",
+    "name": "chart-line-area",
+    "aliases": [
+      "line chart",
+      "curve",
+      "trend",
+      "plot",
+      "performance"
+    ],
+    "category": "line chart",
+    "license": "Apache-2.0",
+    "author": "ByteDance",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/icon-park@1.2.4/icons.json#chart-line-area",
+    "recolor": false
+  },
+  {
+    "ref": "mdi/graph",
+    "set": "mdi",
+    "name": "graph",
+    "aliases": [
+      "graph",
+      "nodes",
+      "edges",
+      "knowledge graph",
+      "network graph",
+      "dependencies",
+      "dependency"
+    ],
+    "category": "graph",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#graph",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/graph-outline",
+    "set": "mdi",
+    "name": "graph-outline",
+    "aliases": [
+      "graph",
+      "nodes",
+      "edges",
+      "knowledge graph",
+      "network graph"
+    ],
+    "category": "graph",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#graph-outline",
+    "recolor": true
+  },
+  {
+    "ref": "tabler/sitemap",
+    "set": "tabler",
+    "name": "sitemap",
+    "aliases": [
+      "hierarchy",
+      "tree",
+      "structure",
+      "taxonomy"
+    ],
+    "category": "hierarchy",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#sitemap",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/sitemap",
+    "set": "mdi",
+    "name": "sitemap",
+    "aliases": [
+      "hierarchy",
+      "tree",
+      "structure",
+      "taxonomy",
+      "flowchart",
+      "workflow"
+    ],
+    "category": "hierarchy",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#sitemap",
+    "recolor": true
+  },
+  {
+    "ref": "tabler/hierarchy",
+    "set": "tabler",
+    "name": "hierarchy",
+    "aliases": [
+      "hierarchy",
+      "tree",
+      "structure",
+      "taxonomy"
+    ],
+    "category": "hierarchy",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#hierarchy",
+    "recolor": true
+  },
+  {
+    "ref": "tabler/robot",
+    "set": "tabler",
+    "name": "robot",
+    "aliases": [
+      "robot",
+      "agent",
+      "embodied agent",
+      "bot"
+    ],
+    "category": "robot",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#robot",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/robot",
+    "set": "mdi",
+    "name": "robot",
+    "aliases": [
+      "robot",
+      "agent",
+      "embodied agent",
+      "bot",
+      "emoji-robot",
+      "emoticon-robot"
+    ],
+    "category": "robot",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#robot",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/robot",
+    "set": "fluent-emoji-flat",
+    "name": "robot",
+    "aliases": [
+      "robot",
+      "agent",
+      "embodied agent",
+      "bot"
+    ],
+    "category": "robot",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#robot",
+    "recolor": false
+  },
+  {
+    "ref": "lucide/robot-arm",
+    "set": "lucide",
+    "name": "robot-arm",
+    "aliases": [
+      "robot arm",
+      "manipulator",
+      "grasp",
+      "manipulation"
+    ],
+    "category": "robot arm",
+    "license": "ISC",
+    "author": "Lucide Contributors",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/lucide@1.2.157/icons.json#robot-arm",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/robot-industrial",
+    "set": "mdi",
+    "name": "robot-industrial",
+    "aliases": [
+      "robot arm",
+      "manipulator",
+      "grasp",
+      "manipulation",
+      "assembly",
+      "autonomous"
+    ],
+    "category": "robot arm",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#robot-industrial",
+    "recolor": true
+  },
+  {
+    "ref": "tabler/user",
+    "set": "tabler",
+    "name": "user",
+    "aliases": [
+      "user",
+      "person",
+      "human",
+      "annotator"
+    ],
+    "category": "user",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#user",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/account",
+    "set": "mdi",
+    "name": "account",
+    "aliases": [
+      "user",
+      "person",
+      "human",
+      "annotator",
+      "person",
+      "user"
+    ],
+    "category": "user",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#account",
+    "recolor": true
+  },
+  {
+    "ref": "icon-park/user",
+    "set": "icon-park",
+    "name": "user",
+    "aliases": [
+      "user",
+      "person",
+      "human",
+      "annotator"
+    ],
+    "category": "user",
+    "license": "Apache-2.0",
+    "author": "ByteDance",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/icon-park@1.2.4/icons.json#user",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/users",
+    "set": "tabler",
+    "name": "users",
+    "aliases": [
+      "group",
+      "people",
+      "team",
+      "crowd",
+      "multi-agent"
+    ],
+    "category": "group",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#users",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/account-group",
+    "set": "mdi",
+    "name": "account-group",
+    "aliases": [
+      "group",
+      "people",
+      "team",
+      "crowd",
+      "multi-agent",
+      "accounts-group",
+      "people-group",
+      "person-group",
+      "user-group",
+      "users-group"
+    ],
+    "category": "group",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#account-group",
+    "recolor": true
+  },
+  {
+    "ref": "tabler/message",
+    "set": "tabler",
+    "name": "message",
+    "aliases": [
+      "chat",
+      "dialogue",
+      "conversation",
+      "message",
+      "response"
+    ],
+    "category": "chat",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#message",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/chat",
+    "set": "mdi",
+    "name": "chat",
+    "aliases": [
+      "chat",
+      "dialogue",
+      "conversation",
+      "message",
+      "response",
+      "message-bubble"
+    ],
+    "category": "chat",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#chat",
+    "recolor": true
+  },
+  {
+    "ref": "icon-park/message",
+    "set": "icon-park",
+    "name": "message",
+    "aliases": [
+      "chat",
+      "dialogue",
+      "conversation",
+      "message",
+      "response"
+    ],
+    "category": "chat",
+    "license": "Apache-2.0",
+    "author": "ByteDance",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/icon-park@1.2.4/icons.json#message",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/help-circle",
+    "set": "tabler",
+    "name": "help-circle",
+    "aliases": [
+      "question",
+      "query",
+      "ask",
+      "help"
+    ],
+    "category": "question",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#help-circle",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/help-circle",
+    "set": "mdi",
+    "name": "help-circle",
+    "aliases": [
+      "question",
+      "query",
+      "ask",
+      "help",
+      "question-mark-circle"
+    ],
+    "category": "question",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#help-circle",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/red-question-mark",
+    "set": "fluent-emoji-flat",
+    "name": "red-question-mark",
+    "aliases": [
+      "question",
+      "query",
+      "ask",
+      "help"
+    ],
+    "category": "question",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#red-question-mark",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/bulb",
+    "set": "tabler",
+    "name": "bulb",
+    "aliases": [
+      "idea",
+      "lightbulb",
+      "insight",
+      "hint"
+    ],
+    "category": "idea",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#bulb",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/lightbulb-on",
+    "set": "mdi",
+    "name": "lightbulb-on",
+    "aliases": [
+      "idea",
+      "lightbulb",
+      "insight",
+      "hint",
+      "bulb-on",
+      "lightbulb-dimmer-100"
+    ],
+    "category": "idea",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#lightbulb-on",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/light-bulb",
+    "set": "fluent-emoji-flat",
+    "name": "light-bulb",
+    "aliases": [
+      "idea",
+      "lightbulb",
+      "insight",
+      "hint"
+    ],
+    "category": "idea",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#light-bulb",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/search",
+    "set": "tabler",
+    "name": "search",
+    "aliases": [
+      "search",
+      "retrieval",
+      "magnifier",
+      "lookup",
+      "find"
+    ],
+    "category": "search",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#search",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/magnify",
+    "set": "mdi",
+    "name": "magnify",
+    "aliases": [
+      "search",
+      "retrieval",
+      "magnifier",
+      "lookup",
+      "find",
+      "magnify-outline",
+      "search"
+    ],
+    "category": "search",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#magnify",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/magnifying-glass-tilted-left",
+    "set": "fluent-emoji-flat",
+    "name": "magnifying-glass-tilted-left",
+    "aliases": [
+      "search",
+      "retrieval",
+      "magnifier",
+      "lookup",
+      "find"
+    ],
+    "category": "search",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#magnifying-glass-tilted-left",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/tool",
+    "set": "tabler",
+    "name": "tool",
+    "aliases": [
+      "tool",
+      "wrench",
+      "tool use",
+      "api call",
+      "function call"
+    ],
+    "category": "tool",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#tool",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/tools",
+    "set": "mdi",
+    "name": "tools",
+    "aliases": [
+      "tool",
+      "wrench",
+      "tool use",
+      "api call",
+      "function call"
+    ],
+    "category": "tool",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#tools",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/hammer-and-wrench",
+    "set": "fluent-emoji-flat",
+    "name": "hammer-and-wrench",
+    "aliases": [
+      "tool",
+      "wrench",
+      "tool use",
+      "api call",
+      "function call"
+    ],
+    "category": "tool",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#hammer-and-wrench",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/checklist",
+    "set": "tabler",
+    "name": "checklist",
+    "aliases": [
+      "plan",
+      "checklist",
+      "todo",
+      "steps",
+      "task list"
+    ],
+    "category": "plan",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#checklist",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/clipboard-list",
+    "set": "mdi",
+    "name": "clipboard-list",
+    "aliases": [
+      "plan",
+      "checklist",
+      "todo",
+      "steps",
+      "task list"
+    ],
+    "category": "plan",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#clipboard-list",
+    "recolor": true
+  },
+  {
+    "ref": "icon-park/checklist",
+    "set": "icon-park",
+    "name": "checklist",
+    "aliases": [
+      "plan",
+      "checklist",
+      "todo",
+      "steps",
+      "task list"
+    ],
+    "category": "plan",
+    "license": "Apache-2.0",
+    "author": "ByteDance",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/icon-park@1.2.4/icons.json#checklist",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/clock",
+    "set": "tabler",
+    "name": "clock",
+    "aliases": [
+      "time",
+      "clock",
+      "step",
+      "timestep",
+      "latency"
+    ],
+    "category": "time",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#clock",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/clock",
+    "set": "mdi",
+    "name": "clock",
+    "aliases": [
+      "time",
+      "clock",
+      "step",
+      "timestep",
+      "latency",
+      "watch-later"
+    ],
+    "category": "time",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#clock",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/alarm-clock",
+    "set": "fluent-emoji-flat",
+    "name": "alarm-clock",
+    "aliases": [
+      "time",
+      "clock",
+      "step",
+      "timestep",
+      "latency"
+    ],
+    "category": "time",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#alarm-clock",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/refresh",
+    "set": "tabler",
+    "name": "refresh",
+    "aliases": [
+      "loop",
+      "iterate",
+      "refresh",
+      "cycle",
+      "update",
+      "feedback"
+    ],
+    "category": "loop",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#refresh",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/sync",
+    "set": "mdi",
+    "name": "sync",
+    "aliases": [
+      "loop",
+      "iterate",
+      "refresh",
+      "cycle",
+      "update",
+      "feedback"
+    ],
+    "category": "loop",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#sync",
+    "recolor": true
+  },
+  {
+    "ref": "lucide/refresh-cw",
+    "set": "lucide",
+    "name": "refresh-cw",
+    "aliases": [
+      "loop",
+      "iterate",
+      "refresh",
+      "cycle",
+      "update",
+      "feedback"
+    ],
+    "category": "loop",
+    "license": "ISC",
+    "author": "Lucide Contributors",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/lucide@1.2.157/icons.json#refresh-cw",
+    "recolor": true
+  },
+  {
+    "ref": "tabler/puzzle",
+    "set": "tabler",
+    "name": "puzzle",
+    "aliases": [
+      "puzzle",
+      "module",
+      "plugin",
+      "component"
+    ],
+    "category": "puzzle",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#puzzle",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/puzzle",
+    "set": "mdi",
+    "name": "puzzle",
+    "aliases": [
+      "puzzle",
+      "module",
+      "plugin",
+      "component",
+      "extension",
+      "jigsaw"
+    ],
+    "category": "puzzle",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#puzzle",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/puzzle-piece",
+    "set": "fluent-emoji-flat",
+    "name": "puzzle-piece",
+    "aliases": [
+      "puzzle",
+      "module",
+      "plugin",
+      "component"
+    ],
+    "category": "puzzle",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#puzzle-piece",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/sparkles",
+    "set": "tabler",
+    "name": "sparkles",
+    "aliases": [
+      "magic",
+      "generate",
+      "sparkles",
+      "generative",
+      "creative"
+    ],
+    "category": "magic",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#sparkles",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/magic-staff",
+    "set": "mdi",
+    "name": "magic-staff",
+    "aliases": [
+      "magic",
+      "generate",
+      "sparkles",
+      "generative",
+      "creative",
+      "magic-wand",
+      "staff-shimmer"
+    ],
+    "category": "magic",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#magic-staff",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/sparkles",
+    "set": "fluent-emoji-flat",
+    "name": "sparkles",
+    "aliases": [
+      "magic",
+      "generate",
+      "sparkles",
+      "generative",
+      "creative"
+    ],
+    "category": "magic",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#sparkles",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/filter",
+    "set": "tabler",
+    "name": "filter",
+    "aliases": [
+      "filter",
+      "funnel",
+      "select",
+      "screening"
+    ],
+    "category": "filter",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#filter",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/filter",
+    "set": "mdi",
+    "name": "filter",
+    "aliases": [
+      "filter",
+      "funnel",
+      "select",
+      "screening",
+      "funnel"
+    ],
+    "category": "filter",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#filter",
+    "recolor": true
+  },
+  {
+    "ref": "icon-park/filter",
+    "set": "icon-park",
+    "name": "filter",
+    "aliases": [
+      "filter",
+      "funnel",
+      "select",
+      "screening"
+    ],
+    "category": "filter",
+    "license": "Apache-2.0",
+    "author": "ByteDance",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/icon-park@1.2.4/icons.json#filter",
+    "recolor": false
+  },
+  {
+    "ref": "lucide/layers",
+    "set": "lucide",
+    "name": "layers",
+    "aliases": [
+      "layers",
+      "stack",
+      "levels",
+      "multi-layer"
+    ],
+    "category": "layers",
+    "license": "ISC",
+    "author": "Lucide Contributors",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/lucide@1.2.157/icons.json#layers",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/layers",
+    "set": "mdi",
+    "name": "layers",
+    "aliases": [
+      "layers",
+      "stack",
+      "levels",
+      "multi-layer"
+    ],
+    "category": "layers",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#layers",
+    "recolor": true
+  },
+  {
+    "ref": "icon-park/layers",
+    "set": "icon-park",
+    "name": "layers",
+    "aliases": [
+      "layers",
+      "stack",
+      "levels",
+      "multi-layer"
+    ],
+    "category": "layers",
+    "license": "Apache-2.0",
+    "author": "ByteDance",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/icon-park@1.2.4/icons.json#layers",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/circle-plus",
+    "set": "tabler",
+    "name": "circle-plus",
+    "aliases": [
+      "add",
+      "plus",
+      "sum",
+      "combine",
+      "concatenate"
+    ],
+    "category": "add",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#circle-plus",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/plus-circle",
+    "set": "mdi",
+    "name": "plus-circle",
+    "aliases": [
+      "add",
+      "plus",
+      "sum",
+      "combine",
+      "concatenate",
+      "add-circle"
+    ],
+    "category": "add",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#plus-circle",
+    "recolor": true
+  },
+  {
+    "ref": "tabler/plus",
+    "set": "tabler",
+    "name": "plus",
+    "aliases": [
+      "add",
+      "plus",
+      "sum",
+      "combine",
+      "concatenate"
+    ],
+    "category": "add",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#plus",
+    "recolor": true
+  },
+  {
+    "ref": "tabler/eye",
+    "set": "tabler",
+    "name": "eye",
+    "aliases": [
+      "eye",
+      "vision",
+      "view",
+      "attention",
+      "observe"
+    ],
+    "category": "eye",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#eye",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/eye",
+    "set": "mdi",
+    "name": "eye",
+    "aliases": [
+      "eye",
+      "vision",
+      "view",
+      "attention",
+      "observe",
+      "remove-red-eye",
+      "show",
+      "visibility"
+    ],
+    "category": "eye",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#eye",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/eye",
+    "set": "fluent-emoji-flat",
+    "name": "eye",
+    "aliases": [
+      "eye",
+      "vision",
+      "view",
+      "attention",
+      "observe"
+    ],
+    "category": "eye",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#eye",
+    "recolor": false
+  },
+  {
+    "ref": "lucide/hand",
+    "set": "lucide",
+    "name": "hand",
+    "aliases": [
+      "hand",
+      "gesture",
+      "touch",
+      "manual"
+    ],
+    "category": "hand",
+    "license": "ISC",
+    "author": "Lucide Contributors",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/lucide@1.2.157/icons.json#hand",
+    "recolor": true
+  },
+  {
+    "ref": "tabler/hand-grab",
+    "set": "tabler",
+    "name": "hand-grab",
+    "aliases": [
+      "hand",
+      "gesture",
+      "touch",
+      "manual"
+    ],
+    "category": "hand",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#hand-grab",
+    "recolor": true
+  },
+  {
+    "ref": "bioicons/hand",
+    "set": "bioicons",
+    "name": "hand",
+    "aliases": [
+      "hand",
+      "gesture",
+      "touch",
+      "manual"
+    ],
+    "category": "hand",
+    "license": "cc-by-3.0",
+    "author": "Servier",
+    "url": "https://github.com/duerrsimon/bioicons/blob/30f1dd71314bf99d22668318769e5f91834660ee/static/icons/cc-by-3.0/Human_physiology/Servier/hand.svg",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/device-gamepad-2",
+    "set": "tabler",
+    "name": "device-gamepad-2",
+    "aliases": [
+      "game",
+      "environment",
+      "play",
+      "reinforcement learning"
+    ],
+    "category": "game",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#device-gamepad-2",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/controller",
+    "set": "mdi",
+    "name": "controller",
+    "aliases": [
+      "game",
+      "environment",
+      "play",
+      "reinforcement learning",
+      "google-controller",
+      "google-gamepad"
+    ],
+    "category": "game",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#controller",
+    "recolor": true
+  },
+  {
+    "ref": "icon-park/gamepad",
+    "set": "icon-park",
+    "name": "gamepad",
+    "aliases": [
+      "game",
+      "environment",
+      "play",
+      "reinforcement learning"
+    ],
+    "category": "game",
+    "license": "Apache-2.0",
+    "author": "ByteDance",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/icon-park@1.2.4/icons.json#gamepad",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/car",
+    "set": "tabler",
+    "name": "car",
+    "aliases": [
+      "car",
+      "vehicle",
+      "autonomous driving",
+      "self-driving"
+    ],
+    "category": "car",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#car",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/car",
+    "set": "mdi",
+    "name": "car",
+    "aliases": [
+      "car",
+      "vehicle",
+      "autonomous driving",
+      "self-driving",
+      "directions-car",
+      "drive-eta",
+      "time-to-leave"
+    ],
+    "category": "car",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#car",
+    "recolor": true
+  },
+  {
+    "ref": "icon-park/car",
+    "set": "icon-park",
+    "name": "car",
+    "aliases": [
+      "car",
+      "vehicle",
+      "autonomous driving",
+      "self-driving"
+    ],
+    "category": "car",
+    "license": "Apache-2.0",
+    "author": "ByteDance",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/icon-park@1.2.4/icons.json#car",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/drone",
+    "set": "tabler",
+    "name": "drone",
+    "aliases": [
+      "drone",
+      "uav",
+      "quadcopter"
+    ],
+    "category": "drone",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#drone",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/quadcopter",
+    "set": "mdi",
+    "name": "quadcopter",
+    "aliases": [
+      "drone",
+      "uav",
+      "quadcopter"
+    ],
+    "category": "drone",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#quadcopter",
+    "recolor": true
+  },
+  {
+    "ref": "tabler/browser",
+    "set": "tabler",
+    "name": "browser",
+    "aliases": [
+      "browser",
+      "website",
+      "web page",
+      "gui"
+    ],
+    "category": "browser",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#browser",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/application",
+    "set": "mdi",
+    "name": "application",
+    "aliases": [
+      "browser",
+      "website",
+      "web page",
+      "gui",
+      "iframe"
+    ],
+    "category": "browser",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#application",
+    "recolor": true
+  },
+  {
+    "ref": "icon-park/web-page",
+    "set": "icon-park",
+    "name": "web-page",
+    "aliases": [
+      "browser",
+      "website",
+      "web page",
+      "gui"
+    ],
+    "category": "browser",
+    "license": "Apache-2.0",
+    "author": "ByteDance",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/icon-park@1.2.4/icons.json#web-page",
+    "recolor": false
+  },
+  {
+    "ref": "lucide/smartphone",
+    "set": "lucide",
+    "name": "smartphone",
+    "aliases": [
+      "phone",
+      "smartphone",
+      "mobile",
+      "app"
+    ],
+    "category": "phone",
+    "license": "ISC",
+    "author": "Lucide Contributors",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/lucide@1.2.157/icons.json#smartphone",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/cellphone",
+    "set": "mdi",
+    "name": "cellphone",
+    "aliases": [
+      "phone",
+      "smartphone",
+      "mobile",
+      "app",
+      "mobile-phone",
+      "smartphone",
+      "stay-current-portrait",
+      "stay-primary-portrait"
+    ],
+    "category": "phone",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#cellphone",
+    "recolor": true
+  },
+  {
+    "ref": "bioicons/smartphone",
+    "set": "bioicons",
+    "name": "smartphone",
+    "aliases": [
+      "phone",
+      "smartphone",
+      "mobile",
+      "app"
+    ],
+    "category": "phone",
+    "license": "cc-0",
+    "author": "OpenClipart",
+    "url": "https://github.com/duerrsimon/bioicons/blob/30f1dd71314bf99d22668318769e5f91834660ee/static/icons/cc-0/General_items/OpenClipart/smartphone.svg",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/device-laptop",
+    "set": "tabler",
+    "name": "device-laptop",
+    "aliases": [
+      "computer",
+      "laptop",
+      "monitor",
+      "desktop",
+      "screen"
+    ],
+    "category": "computer",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#device-laptop",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/monitor",
+    "set": "mdi",
+    "name": "monitor",
+    "aliases": [
+      "computer",
+      "laptop",
+      "monitor",
+      "desktop",
+      "screen",
+      "desktop-windows"
+    ],
+    "category": "computer",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#monitor",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/laptop",
+    "set": "fluent-emoji-flat",
+    "name": "laptop",
+    "aliases": [
+      "computer",
+      "laptop",
+      "monitor",
+      "desktop",
+      "screen"
+    ],
+    "category": "computer",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#laptop",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/mail",
+    "set": "tabler",
+    "name": "mail",
+    "aliases": [
+      "email",
+      "mail",
+      "envelope",
+      "message"
+    ],
+    "category": "email",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#mail",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/email",
+    "set": "mdi",
+    "name": "email",
+    "aliases": [
+      "email",
+      "mail",
+      "envelope",
+      "message",
+      "envelope",
+      "local-post-office",
+      "markunread"
+    ],
+    "category": "email",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#email",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/e-mail",
+    "set": "fluent-emoji-flat",
+    "name": "e-mail",
+    "aliases": [
+      "email",
+      "mail",
+      "envelope",
+      "message"
+    ],
+    "category": "email",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#e-mail",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/api",
+    "set": "tabler",
+    "name": "api",
+    "aliases": [
+      "api",
+      "plug",
+      "interface",
+      "connector",
+      "integration"
+    ],
+    "category": "api",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#api",
+    "recolor": true
+  },
+  {
+    "ref": "tabler/plug",
+    "set": "tabler",
+    "name": "plug",
+    "aliases": [
+      "api",
+      "plug",
+      "interface",
+      "connector",
+      "integration"
+    ],
+    "category": "api",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#plug",
+    "recolor": true
+  },
+  {
+    "ref": "icon-park/api",
+    "set": "icon-park",
+    "name": "api",
+    "aliases": [
+      "api",
+      "plug",
+      "interface",
+      "connector",
+      "integration"
+    ],
+    "category": "api",
+    "license": "Apache-2.0",
+    "author": "ByteDance",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/icon-park@1.2.4/icons.json#api",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/link",
+    "set": "tabler",
+    "name": "link",
+    "aliases": [
+      "link",
+      "chain",
+      "connection",
+      "url"
+    ],
+    "category": "link",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#link",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/link",
+    "set": "mdi",
+    "name": "link",
+    "aliases": [
+      "link",
+      "chain",
+      "connection",
+      "url",
+      "insert-link"
+    ],
+    "category": "link",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#link",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/link",
+    "set": "fluent-emoji-flat",
+    "name": "link",
+    "aliases": [
+      "link",
+      "chain",
+      "connection",
+      "url"
+    ],
+    "category": "link",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#link",
+    "recolor": false
+  },
+  {
+    "ref": "mdi/molecule",
+    "set": "mdi",
+    "name": "molecule",
+    "aliases": [
+      "molecule",
+      "chemistry",
+      "compound",
+      "drug"
+    ],
+    "category": "molecule",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#molecule",
+    "recolor": true
+  },
+  {
+    "ref": "bioicons/protein-backbone-schematic",
+    "set": "bioicons",
+    "name": "protein-backbone-schematic",
+    "aliases": [
+      "molecule",
+      "chemistry",
+      "compound",
+      "drug"
+    ],
+    "category": "molecule",
+    "license": "cc-0",
+    "author": "Simon Dürr",
+    "url": "https://github.com/duerrsimon/bioicons/blob/30f1dd71314bf99d22668318769e5f91834660ee/static/icons/cc-0/Molecular_modelling/Simon_D%C3%BCrr/protein-backbone-schematic.svg",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/atom",
+    "set": "tabler",
+    "name": "atom",
+    "aliases": [
+      "atom",
+      "physics",
+      "particle"
+    ],
+    "category": "atom",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#atom",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/atom",
+    "set": "mdi",
+    "name": "atom",
+    "aliases": [
+      "atom",
+      "physics",
+      "particle"
+    ],
+    "category": "atom",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#atom",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/atom-symbol",
+    "set": "fluent-emoji-flat",
+    "name": "atom-symbol",
+    "aliases": [
+      "atom",
+      "physics",
+      "particle"
+    ],
+    "category": "atom",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#atom-symbol",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/dna",
+    "set": "tabler",
+    "name": "dna",
+    "aliases": [
+      "dna",
+      "gene",
+      "genome",
+      "sequence"
+    ],
+    "category": "dna",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#dna",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/dna",
+    "set": "mdi",
+    "name": "dna",
+    "aliases": [
+      "dna",
+      "gene",
+      "genome",
+      "sequence",
+      "helix"
+    ],
+    "category": "dna",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#dna",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/dna",
+    "set": "fluent-emoji-flat",
+    "name": "dna",
+    "aliases": [
+      "dna",
+      "gene",
+      "genome",
+      "sequence"
+    ],
+    "category": "dna",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#dna",
+    "recolor": false
+  },
+  {
+    "ref": "healthicons/egg-cell",
+    "set": "healthicons",
+    "name": "egg-cell",
+    "aliases": [
+      "cell",
+      "biology",
+      "bacteria",
+      "microbe"
+    ],
+    "category": "cell",
+    "license": "MIT",
+    "author": "Resolve to Save Lives",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/healthicons@1.2.18/icons.json#egg-cell",
+    "recolor": true
+  },
+  {
+    "ref": "bioicons/simple-cell1",
+    "set": "bioicons",
+    "name": "simple-cell1",
+    "aliases": [
+      "cell",
+      "biology",
+      "bacteria",
+      "microbe"
+    ],
+    "category": "cell",
+    "license": "cc-0",
+    "author": "Marnie-Maddock",
+    "url": "https://github.com/duerrsimon/bioicons/blob/30f1dd71314bf99d22668318769e5f91834660ee/static/icons/cc-0/Cell_types/Marnie-Maddock/simple_cell1.svg",
+    "recolor": false
+  },
+  {
+    "ref": "mdi/bacteria",
+    "set": "mdi",
+    "name": "bacteria",
+    "aliases": [
+      "cell",
+      "biology",
+      "bacteria",
+      "microbe"
+    ],
+    "category": "cell",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#bacteria",
+    "recolor": true
+  },
+  {
+    "ref": "bioicons/enzyme-blue-3d",
+    "set": "bioicons",
+    "name": "enzyme-blue-3d",
+    "aliases": [
+      "protein",
+      "structure",
+      "folding",
+      "enzyme"
+    ],
+    "category": "protein",
+    "license": "cc-by-3.0",
+    "author": "Servier",
+    "url": "https://github.com/duerrsimon/bioicons/blob/30f1dd71314bf99d22668318769e5f91834660ee/static/icons/cc-by-3.0/Intracellular_components/Servier/enzyme-blue-3d.svg",
+    "recolor": false
+  },
+  {
+    "ref": "bioicons/protein-10",
+    "set": "bioicons",
+    "name": "protein-10",
+    "aliases": [
+      "protein",
+      "structure",
+      "folding",
+      "enzyme"
+    ],
+    "category": "protein",
+    "license": "cc-by-3.0",
+    "author": "Servier",
+    "url": "https://github.com/duerrsimon/bioicons/blob/30f1dd71314bf99d22668318769e5f91834660ee/static/icons/cc-by-3.0/Intracellular_components/Servier/protein-10.svg",
+    "recolor": false
+  },
+  {
+    "ref": "bioicons/antibody",
+    "set": "bioicons",
+    "name": "antibody",
+    "aliases": [
+      "protein",
+      "structure",
+      "folding",
+      "enzyme"
+    ],
+    "category": "protein",
+    "license": "cc-by-3.0",
+    "author": "Servier",
+    "url": "https://github.com/duerrsimon/bioicons/blob/30f1dd71314bf99d22668318769e5f91834660ee/static/icons/cc-by-3.0/Blood_Immunology/Servier/antibody.svg",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/microscope",
+    "set": "tabler",
+    "name": "microscope",
+    "aliases": [
+      "microscope",
+      "lab",
+      "imaging",
+      "biology"
+    ],
+    "category": "microscope",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#microscope",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/microscope",
+    "set": "mdi",
+    "name": "microscope",
+    "aliases": [
+      "microscope",
+      "lab",
+      "imaging",
+      "biology"
+    ],
+    "category": "microscope",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#microscope",
+    "recolor": true
+  },
+  {
+    "ref": "bioicons/microscope",
+    "set": "bioicons",
+    "name": "microscope",
+    "aliases": [
+      "microscope",
+      "lab",
+      "imaging",
+      "biology"
+    ],
+    "category": "microscope",
+    "license": "cc-by-3.0",
+    "author": "Servier",
+    "url": "https://github.com/duerrsimon/bioicons/blob/30f1dd71314bf99d22668318769e5f91834660ee/static/icons/cc-by-3.0/Lab_apparatus/Servier/microscope.svg",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/flask",
+    "set": "tabler",
+    "name": "flask",
+    "aliases": [
+      "flask",
+      "experiment",
+      "lab",
+      "chemistry"
+    ],
+    "category": "flask",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#flask",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/flask",
+    "set": "mdi",
+    "name": "flask",
+    "aliases": [
+      "flask",
+      "experiment",
+      "lab",
+      "chemistry"
+    ],
+    "category": "flask",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#flask",
+    "recolor": true
+  },
+  {
+    "ref": "bioicons/beaker-red",
+    "set": "bioicons",
+    "name": "beaker-red",
+    "aliases": [
+      "flask",
+      "experiment",
+      "lab",
+      "chemistry"
+    ],
+    "category": "flask",
+    "license": "cc-by-3.0",
+    "author": "Servier",
+    "url": "https://github.com/duerrsimon/bioicons/blob/30f1dd71314bf99d22668318769e5f91834660ee/static/icons/cc-by-3.0/Chemistry/Servier/beaker-red.svg",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/pill",
+    "set": "tabler",
+    "name": "pill",
+    "aliases": [
+      "medicine",
+      "pill",
+      "drug",
+      "treatment"
+    ],
+    "category": "medicine",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#pill",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/pill",
+    "set": "mdi",
+    "name": "pill",
+    "aliases": [
+      "medicine",
+      "pill",
+      "drug",
+      "treatment",
+      "capsule"
+    ],
+    "category": "medicine",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#pill",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/pill",
+    "set": "fluent-emoji-flat",
+    "name": "pill",
+    "aliases": [
+      "medicine",
+      "pill",
+      "drug",
+      "treatment"
+    ],
+    "category": "medicine",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#pill",
+    "recolor": false
+  },
+  {
+    "ref": "lucide/heart-pulse",
+    "set": "lucide",
+    "name": "heart-pulse",
+    "aliases": [
+      "medical",
+      "health",
+      "heart",
+      "clinical",
+      "hospital"
+    ],
+    "category": "medical",
+    "license": "ISC",
+    "author": "Lucide Contributors",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/lucide@1.2.157/icons.json#heart-pulse",
+    "recolor": true
+  },
+  {
+    "ref": "tabler/stethoscope",
+    "set": "tabler",
+    "name": "stethoscope",
+    "aliases": [
+      "medical",
+      "health",
+      "heart",
+      "clinical",
+      "hospital",
+      "sthetoscope"
+    ],
+    "category": "medical",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#stethoscope",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/stethoscope",
+    "set": "fluent-emoji-flat",
+    "name": "stethoscope",
+    "aliases": [
+      "medical",
+      "health",
+      "heart",
+      "clinical",
+      "hospital"
+    ],
+    "category": "medical",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#stethoscope",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/plant",
+    "set": "tabler",
+    "name": "plant",
+    "aliases": [
+      "plant",
+      "leaf",
+      "agriculture",
+      "ecology"
+    ],
+    "category": "plant",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#plant",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/leaf",
+    "set": "mdi",
+    "name": "leaf",
+    "aliases": [
+      "plant",
+      "leaf",
+      "agriculture",
+      "ecology"
+    ],
+    "category": "plant",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#leaf",
+    "recolor": true
+  },
+  {
+    "ref": "bioicons/maize-plant",
+    "set": "bioicons",
+    "name": "maize-plant",
+    "aliases": [
+      "plant",
+      "leaf",
+      "agriculture",
+      "ecology"
+    ],
+    "category": "plant",
+    "license": "cc-by-4.0",
+    "author": "Guillaume Lobet",
+    "url": "https://github.com/duerrsimon/bioicons/blob/30f1dd71314bf99d22668318769e5f91834660ee/static/icons/cc-by-4.0/Plants_Algae/Guillaume_Lobet/Maize_Plant.svg",
+    "recolor": false
+  },
+  {
+    "ref": "lucide/thermometer-sun",
+    "set": "lucide",
+    "name": "thermometer-sun",
+    "aliases": [
+      "climate",
+      "weather",
+      "earth science"
+    ],
+    "category": "climate",
+    "license": "ISC",
+    "author": "Lucide Contributors",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/lucide@1.2.157/icons.json#thermometer-sun",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/thermometer",
+    "set": "mdi",
+    "name": "thermometer",
+    "aliases": [
+      "climate",
+      "weather",
+      "earth science",
+      "temperature"
+    ],
+    "category": "climate",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#thermometer",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/thermometer",
+    "set": "fluent-emoji-flat",
+    "name": "thermometer",
+    "aliases": [
+      "climate",
+      "weather",
+      "earth science"
+    ],
+    "category": "climate",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#thermometer",
+    "recolor": false
+  },
+  {
+    "ref": "tabler/satellite",
+    "set": "tabler",
+    "name": "satellite",
+    "aliases": [
+      "satellite",
+      "remote sensing",
+      "space"
+    ],
+    "category": "satellite",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#satellite",
+    "recolor": true
+  },
+  {
+    "ref": "lucide/satellite-dish",
+    "set": "lucide",
+    "name": "satellite-dish",
+    "aliases": [
+      "satellite",
+      "remote sensing",
+      "space"
+    ],
+    "category": "satellite",
+    "license": "ISC",
+    "author": "Lucide Contributors",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/lucide@1.2.157/icons.json#satellite-dish",
+    "recolor": true
+  },
+  {
+    "ref": "fluent-emoji-flat/satellite",
+    "set": "fluent-emoji-flat",
+    "name": "satellite",
+    "aliases": [
+      "satellite",
+      "remote sensing",
+      "space"
+    ],
+    "category": "satellite",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#satellite",
+    "recolor": false
+  },
+  {
+    "ref": "simple-icons/openai",
+    "set": "simple-icons",
+    "name": "openai",
+    "aliases": [
+      "openai",
+      "gpt",
+      "chatgpt"
+    ],
+    "category": "openai",
+    "license": "CC0-1.0",
+    "author": "Simple Icons Collaborators",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/simple-icons@1.2.103/icons.json#openai",
+    "recolor": true
+  },
+  {
+    "ref": "logos/openai",
+    "set": "logos",
+    "name": "openai",
+    "aliases": [
+      "openai",
+      "gpt",
+      "chatgpt"
+    ],
+    "category": "openai",
+    "license": "CC0-1.0",
+    "author": "Gil Barbara",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/logos@1.2.20/icons.json#openai",
+    "recolor": false
+  },
+  {
+    "ref": "simple-icons/huggingface",
+    "set": "simple-icons",
+    "name": "huggingface",
+    "aliases": [
+      "hugging face",
+      "huggingface",
+      "transformers"
+    ],
+    "category": "hugging face",
+    "license": "CC0-1.0",
+    "author": "Simple Icons Collaborators",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/simple-icons@1.2.103/icons.json#huggingface",
+    "recolor": true
+  },
+  {
+    "ref": "logos/hugging-face-icon",
+    "set": "logos",
+    "name": "hugging-face-icon",
+    "aliases": [
+      "hugging face",
+      "huggingface",
+      "transformers"
+    ],
+    "category": "hugging face",
+    "license": "CC0-1.0",
+    "author": "Gil Barbara",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/logos@1.2.20/icons.json#hugging-face-icon",
+    "recolor": false
+  },
+  {
+    "ref": "logos/hugging-face",
+    "set": "logos",
+    "name": "hugging-face",
+    "aliases": [
+      "hugging face",
+      "huggingface",
+      "transformers"
+    ],
+    "category": "hugging face",
+    "license": "CC0-1.0",
+    "author": "Gil Barbara",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/logos@1.2.20/icons.json#hugging-face",
+    "recolor": false
+  },
+  {
+    "ref": "simple-icons/pytorch",
+    "set": "simple-icons",
+    "name": "pytorch",
+    "aliases": [
+      "pytorch",
+      "torch"
+    ],
+    "category": "pytorch",
+    "license": "CC0-1.0",
+    "author": "Simple Icons Collaborators",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/simple-icons@1.2.103/icons.json#pytorch",
+    "recolor": true
+  },
+  {
+    "ref": "logos/pytorch-icon",
+    "set": "logos",
+    "name": "pytorch-icon",
+    "aliases": [
+      "pytorch",
+      "torch"
+    ],
+    "category": "pytorch",
+    "license": "CC0-1.0",
+    "author": "Gil Barbara",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/logos@1.2.20/icons.json#pytorch-icon",
+    "recolor": false
+  },
+  {
+    "ref": "logos/pytorch",
+    "set": "logos",
+    "name": "pytorch",
+    "aliases": [
+      "pytorch",
+      "torch"
+    ],
+    "category": "pytorch",
+    "license": "CC0-1.0",
+    "author": "Gil Barbara",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/logos@1.2.20/icons.json#pytorch",
+    "recolor": false
+  },
+  {
+    "ref": "simple-icons/tensorflow",
+    "set": "simple-icons",
+    "name": "tensorflow",
+    "aliases": [
+      "tensorflow"
+    ],
+    "category": "tensorflow",
+    "license": "CC0-1.0",
+    "author": "Simple Icons Collaborators",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/simple-icons@1.2.103/icons.json#tensorflow",
+    "recolor": true
+  },
+  {
+    "ref": "logos/tensorflow",
+    "set": "logos",
+    "name": "tensorflow",
+    "aliases": [
+      "tensorflow"
+    ],
+    "category": "tensorflow",
+    "license": "CC0-1.0",
+    "author": "Gil Barbara",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/logos@1.2.20/icons.json#tensorflow",
+    "recolor": false
+  },
+  {
+    "ref": "simple-icons/python",
+    "set": "simple-icons",
+    "name": "python",
+    "aliases": [
+      "python"
+    ],
+    "category": "python",
+    "license": "CC0-1.0",
+    "author": "Simple Icons Collaborators",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/simple-icons@1.2.103/icons.json#python",
+    "recolor": true
+  },
+  {
+    "ref": "logos/python",
+    "set": "logos",
+    "name": "python",
+    "aliases": [
+      "python"
+    ],
+    "category": "python",
+    "license": "CC0-1.0",
+    "author": "Gil Barbara",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/logos@1.2.20/icons.json#python",
+    "recolor": false
+  },
+  {
+    "ref": "simple-icons/meta",
+    "set": "simple-icons",
+    "name": "meta",
+    "aliases": [
+      "meta",
+      "llama",
+      "facebook"
+    ],
+    "category": "meta",
+    "license": "CC0-1.0",
+    "author": "Simple Icons Collaborators",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/simple-icons@1.2.103/icons.json#meta",
+    "recolor": true
+  },
+  {
+    "ref": "logos/meta-icon",
+    "set": "logos",
+    "name": "meta-icon",
+    "aliases": [
+      "meta",
+      "llama",
+      "facebook"
+    ],
+    "category": "meta",
+    "license": "CC0-1.0",
+    "author": "Gil Barbara",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/logos@1.2.20/icons.json#meta-icon",
+    "recolor": false
+  },
+  {
+    "ref": "fluent-emoji-flat/llama",
+    "set": "fluent-emoji-flat",
+    "name": "llama",
+    "aliases": [
+      "meta",
+      "llama",
+      "facebook"
+    ],
+    "category": "meta",
+    "license": "MIT",
+    "author": "Microsoft Corporation",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/fluent-emoji-flat@1.2.6/icons.json#llama",
+    "recolor": false
+  },
+  {
+    "ref": "simple-icons/google",
+    "set": "simple-icons",
+    "name": "google",
+    "aliases": [
+      "google",
+      "gemini",
+      "deepmind"
+    ],
+    "category": "google",
+    "license": "CC0-1.0",
+    "author": "Simple Icons Collaborators",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/simple-icons@1.2.103/icons.json#google",
+    "recolor": true
+  },
+  {
+    "ref": "simple-icons/googlegemini",
+    "set": "simple-icons",
+    "name": "googlegemini",
+    "aliases": [
+      "google",
+      "gemini",
+      "deepmind"
+    ],
+    "category": "google",
+    "license": "CC0-1.0",
+    "author": "Simple Icons Collaborators",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/simple-icons@1.2.103/icons.json#googlegemini",
+    "recolor": true
+  },
+  {
+    "ref": "logos/google-gemini",
+    "set": "logos",
+    "name": "google-gemini",
+    "aliases": [
+      "google",
+      "gemini",
+      "deepmind"
+    ],
+    "category": "google",
+    "license": "CC0-1.0",
+    "author": "Gil Barbara",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/logos@1.2.20/icons.json#google-gemini",
+    "recolor": false
+  },
+  {
+    "ref": "simple-icons/anthropic",
+    "set": "simple-icons",
+    "name": "anthropic",
+    "aliases": [
+      "anthropic",
+      "claude"
+    ],
+    "category": "anthropic",
+    "license": "CC0-1.0",
+    "author": "Simple Icons Collaborators",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/simple-icons@1.2.103/icons.json#anthropic",
+    "recolor": true
+  },
+  {
+    "ref": "simple-icons/claude",
+    "set": "simple-icons",
+    "name": "claude",
+    "aliases": [
+      "anthropic",
+      "claude"
+    ],
+    "category": "anthropic",
+    "license": "CC0-1.0",
+    "author": "Simple Icons Collaborators",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/simple-icons@1.2.103/icons.json#claude",
+    "recolor": true
+  },
+  {
+    "ref": "logos/claude",
+    "set": "logos",
+    "name": "claude",
+    "aliases": [
+      "anthropic",
+      "claude"
+    ],
+    "category": "anthropic",
+    "license": "CC0-1.0",
+    "author": "Gil Barbara",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/logos@1.2.20/icons.json#claude",
+    "recolor": false
+  },
+  {
+    "ref": "simple-icons/github",
+    "set": "simple-icons",
+    "name": "github",
+    "aliases": [
+      "github",
+      "repository",
+      "git"
+    ],
+    "category": "github",
+    "license": "CC0-1.0",
+    "author": "Simple Icons Collaborators",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/simple-icons@1.2.103/icons.json#github",
+    "recolor": true
+  },
+  {
+    "ref": "logos/github-icon",
+    "set": "logos",
+    "name": "github-icon",
+    "aliases": [
+      "github",
+      "repository",
+      "git"
+    ],
+    "category": "github",
+    "license": "CC0-1.0",
+    "author": "Gil Barbara",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/logos@1.2.20/icons.json#github-icon",
+    "recolor": false
+  },
+  {
+    "ref": "simple-icons/nvidia",
+    "set": "simple-icons",
+    "name": "nvidia",
+    "aliases": [
+      "nvidia",
+      "cuda"
+    ],
+    "category": "nvidia",
+    "license": "CC0-1.0",
+    "author": "Simple Icons Collaborators",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/simple-icons@1.2.103/icons.json#nvidia",
+    "recolor": true
+  },
+  {
+    "ref": "logos/nvidia",
+    "set": "logos",
+    "name": "nvidia",
+    "aliases": [
+      "nvidia",
+      "cuda"
+    ],
+    "category": "nvidia",
+    "license": "CC0-1.0",
+    "author": "Gil Barbara",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/logos@1.2.20/icons.json#nvidia",
+    "recolor": false
+  },
+  {
+    "ref": "mdi/gauge",
+    "set": "mdi",
+    "name": "gauge",
+    "aliases": [
+      "metric",
+      "gauge",
+      "dial",
+      "performance",
+      "speed",
+      "meter",
+      "throughput",
+      "score",
+      "barometer",
+      "swap-driving-apps-wheel"
+    ],
+    "category": "metric",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#gauge",
+    "recolor": true
+  },
+  {
+    "ref": "tabler/gauge",
+    "set": "tabler",
+    "name": "gauge",
+    "aliases": [
+      "metric",
+      "gauge",
+      "dial",
+      "performance",
+      "speed",
+      "meter",
+      "throughput",
+      "score"
+    ],
+    "category": "metric",
+    "license": "MIT",
+    "author": "Paweł Kuna",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/tabler@1.2.46/icons.json#gauge",
+    "recolor": true
+  },
+  {
+    "ref": "carbon/meter-alt",
+    "set": "carbon",
+    "name": "meter-alt",
+    "aliases": [
+      "metric",
+      "gauge",
+      "dial",
+      "performance",
+      "speed",
+      "meter",
+      "throughput",
+      "score"
+    ],
+    "category": "metric",
+    "license": "Apache-2.0",
+    "author": "IBM",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/carbon@1.2.30/icons.json#meter-alt",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/memory",
+    "set": "mdi",
+    "name": "memory",
+    "aliases": [
+      "memory",
+      "ram",
+      "cache",
+      "buffer",
+      "store"
+    ],
+    "category": "memory",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#memory",
+    "recolor": true
+  },
+  {
+    "ref": "mdi/memory-arrow-down",
+    "set": "mdi",
+    "name": "memory-arrow-down",
+    "aliases": [
+      "memory",
+      "ram",
+      "cache",
+      "buffer",
+      "store",
+      "chip-arrow-down"
+    ],
+    "category": "memory",
+    "license": "Apache-2.0",
+    "author": "Pictogrammers",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/mdi@1.2.3/icons.json#memory-arrow-down",
+    "recolor": true
+  },
+  {
+    "ref": "carbon/pipelines",
+    "set": "carbon",
+    "name": "pipelines",
+    "aliases": [
+      "pipeline",
+      "flow",
+      "process",
+      "stage",
+      "workflow"
+    ],
+    "category": "pipeline",
+    "license": "Apache-2.0",
+    "author": "IBM",
+    "url": "https://cdn.jsdelivr.net/npm/@iconify-json/carbon@1.2.30/icons.json#pipelines",
+    "recolor": true
+  }
+]

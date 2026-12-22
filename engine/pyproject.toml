@@ -1,0 +1,242 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "figo"
+# The version lives in figo/__init__.py (`figo --version`, pack records).
+dynamic = ["version"]
+description = "Turn a paper or an idea into an editable SVG method figure, drawn by a coding agent in a checked environment"
+readme = { file = "README.md", content-type = "text/markdown" }
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+requires-python = ">=3.12"
+authors = [{ name = "Figo Contributors" }]
+keywords = ["coding-agent", "harness", "scientific-figures", "method-figure", "svg"]
+classifiers = [
+    "Development Status :: 2 - Pre-Alpha",
+    "Intended Audience :: Science/Research",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: Visualization",
+    "Typing :: Typed",
+]
+# The core (tool contracts, toolkits, SVG scene parsing, checks, the image-model
+# client, the pi bridge, the scripted planner) needs pydantic and httpx. The browser
+# driver, PDF parsing, and LaTeX parsing are extras imported at their use sites;
+# a real run needs `render`, `pdf`, and `blueprint`, and LaTeX or arXiv input needs `latex` (or `all`).
+dependencies = [
+    "pydantic>=2.6",
+    "httpx>=0.27",
+    "tomlkit>=0.15.2",
+]
+
+[project.optional-dependencies]
+render = ["playwright>=1.45"]
+pdf = ["pymupdf>=2.1", "pymupdf4llm>=2.1"]
+latex = ["pylatexenc>=2.10"]
+# The blueprint: OCR (RapidOCR ships its ONNX models in the wheel) and pixel
+# measurements (OpenCV fits and traces frame outlines, compares regions). A
+# real run needs it.
+blueprint = [
+    "rapidocr>=3", "onnxruntime>=1.17", "pillow>=10", "numpy>=1.26",
+    "opencv-python-headless>=4.8",
+]
+# The exemplar library: pyarrow reads the datasets it imports (parquet);
+# Pillow and NumPy store and measure the figures.
+library = ["pyarrow>=15", "pillow>=10", "numpy>=1.26"]
+# The poster's scan-to-read tiles: segno writes QR codes as PNG, no plot library.
+poster = ["segno>=1.6"]
+# `figo web`: the local server that runs the figure flow from a browser.
+web = ["fastapi>=0.110", "uvicorn>=0.27"]
+test = ["pytest>=8", "pytest-timeout>=2.3", "pytest-cov>=6", "pytest-xdist>=3.6"]
+dev = ["figo[test]", "ruff>=0.6", "pre-commit>=3.7", "pyright[nodejs]>=1.1.414", "poethepoet>=0.37", "import-linter>=2.3"]
+all = ["figo[render,pdf,latex,blueprint,library,poster,web]"]
+
+[project.urls]
+Repository = "https://github.com/jzx05/PaperHarness"
+Documentation = "https://github.com/jzx05/PaperHarness/tree/main/docs"
+Issues = "https://github.com/jzx05/PaperHarness/issues"
+
+[project.scripts]
+figo = "figo.cli.main:main"
+agy-figo = "agy_figo.cli:main"
+figo-mcp = "agy_figo.mcp_server:main"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.dynamic]
+version = { attr = "figo.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["figo*", "agy_figo*"]
+
+[tool.setuptools.package-data]
+"figo" = ["py.typed", "config.example.toml"]
+# The bundled text faces and their licenses, so an installed figo can embed
+# them without the checkout (figo/fonts/faces.py reads this folder).
+"figo.fonts" = ["data/*"]
+"figo.figure" = ["guides/*.md", "skills/*/SKILL.md", "skills/*/references/*.md", "styles.toml"]
+"figo.vector" = ["guides/*.md", "templates/*"]
+# draw.io's viewer and its MathJax, pinned by SHA-256 in engine.py.
+"figo.vector.drawio" = ["*.js", "viewer/*"]
+"figo.skills" = ["*/SKILL.md", "*/references/*.md"]
+"figo.edit" = ["skills/*/SKILL.md", "skills/*/references/*.md"]
+"figo.poster" = ["skills/*/SKILL.md", "templates/*.md", "templates/*/*", "templates/*/*/*"]
+"figo.web" = ["static/*", "static/*/*"]
+
+[tool.pytest.ini_options]
+addopts = ["--import-mode=importlib"]
+pythonpath = ["."]
+testpaths = ["tests/unit_tests"]
+timeout = 60
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+extend-exclude = ["runs", ".venv"]
+
+[tool.ruff.lint]
+# Preview rules run only where named (PLW1514), so a ruff upgrade cannot
+# switch on unreviewed ones.
+preview = true
+explicit-preview-rules = true
+select = [
+    "E", "F", "I", "W", "B", "UP", "RUF", "SIM", "C4", "PIE", "PERF", "FURB",
+    "RET", "PGH", "LOG", "G", "FLY", "N", "PT", "ISC",
+    "PTH",      # paths through pathlib (CLAUDE.md, Linux first)
+    "PLW1514",  # text read and written with an explicit encoding
+    "T20",      # runtime output through the logger, not print
+    "TID253",   # optional dependencies imported at their use sites
+]
+ignore = [
+    "E501",
+    # Prompts list paragraphs as implicitly joined strings on purpose.
+    "ISC004",
+    # Figure text, math, and Chinese comments use typographic characters
+    # (−, ×, full-width punctuation) on purpose.
+    "RUF001", "RUF002", "RUF003",
+    # Tests assert several facts about one result in one line.
+    "PT018",
+    # Exceptions are named for the event (JudgeRefused), not with Error.
+    "N818",
+]
+
+[tool.ruff.lint.flake8-tidy-imports]
+# The extras in [project.optional-dependencies]: the core and `figo --help`
+# must import without them, so figo imports them inside the functions that
+# use them. Tests and scripts that need them may import them at the top.
+banned-module-level-imports = [
+    "playwright", "fitz", "pymupdf", "pymupdf4llm", "pylatexenc", "rapidocr",
+    "onnxruntime", "cv2", "numpy", "PIL", "pyarrow", "segno", "fastapi",
+    "starlette", "uvicorn",
+]
+
+[tool.ruff.lint.per-file-ignores]
+# The CLI prints its results.
+"figo/cli/{main,output}.py" = ["T20"]
+# The LaTeX reader is itself pylatexenc's use site; figo imports it lazily.
+"figo/sources/latex.py" = ["TID253"]
+# The web server is FastAPI's use site; `figo web` imports it lazily.
+"figo/web/server.py" = ["TID253"]
+# Tests and one-off scripts run with their extras installed and print to the
+# terminal.
+"{tests,examples,preferences}/**" = ["TID253", "T20"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["figo"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.pyright]
+# The tests and scripts too: a fake that does not match the interface it
+# stands in for hides a mismatch the product code would be refused for.
+include = ["figo", "tests", "examples"]
+pythonVersion = "3.12"
+typeCheckingMode = "standard"
+venvPath = "."
+venv = ".venv"
+
+[tool.coverage.run]
+source = ["figo"]
+branch = true
+# The end-to-end tests run figo as pi's child process; measure it there too.
+parallel = true
+patch = ["subprocess"]
+
+[tool.coverage.report]
+# 89% on 2026-12-14 with TeX Live installed; CI skips the formula tests.
+# Raise the floor as coverage grows, never lower it to pass.
+fail_under = 85
+skip_covered = true
+show_missing = true
+exclude_also = ["if TYPE_CHECKING:", "raise NotImplementedError"]
+
+# One entry point for the checks, run the same way locally and in CI:
+# `poe check` runs everything CI runs; `poe <task>` runs one (`poe` lists them).
+# Tests run in parallel, one browser per worker; at most 4 workers, since each
+# holds a Chromium and OCR models (8 exhausted a 7 GB machine). Plain `pytest`
+# stays serial for debugging one test.
+[tool.poe.env]
+PARALLEL = "-n auto --maxprocesses 4"
+
+[tool.poe.tasks]
+lint = { sequence = ["ruff check .", "ruff format --check .", "lint-imports"], default_item_type = "cmd", help = "ruff lint and format check, and the package layers" }
+format = { sequence = ["ruff check --fix .", "ruff format ."], default_item_type = "cmd", help = "apply ruff fixes and formatting" }
+typecheck = { cmd = "pyright", help = "pyright on figo/, tests/, and examples/" }
+test = { cmd = "pytest tests/unit_tests $PARALLEL", help = "offline unit tests" }
+e2e = { cmd = "pytest tests/e2e_tests $PARALLEL", help = "pi and browser end-to-end tests" }
+core = { cmd = "pytest tests/unit_tests/figo/test_core_imports.py", help = "the core imports without the extras" }
+pi = { sequence = ["npm --prefix pi run check", "npm --prefix pi test"], default_item_type = "cmd", help = "the pi extension's typecheck and tests" }
+hooks = { cmd = "pre-commit run --all-files", help = "every pre-commit hook on every file" }
+check = { sequence = ["lint", "typecheck", "core", "test", "e2e", "pi"], help = "everything CI runs" }
+
+[tool.poe.tasks.cov]
+help = "unit and end-to-end tests with line and branch coverage of figo/"
+# pytest-cov combines the subprocesses' data itself.
+cmd = "pytest tests/unit_tests tests/e2e_tests $PARALLEL --cov --cov-report=term --cov-report=xml"
+
+# Package layers, top to bottom: a layer may import those below it, never
+# above (`poe lint` runs lint-imports; tests/unit_tests/test_layers.py too).
+# Every package of figo is in a layer (exhaustive): a new one must be placed.
+# One import breaks the order; it is named in ignore_imports with its reason,
+# so no other import in that direction passes. docs/extending.md
+# ("Layers") explains the order.
+[tool.importlinter]
+root_package = "figo"
+
+[[tool.importlinter.contracts]]
+name = "Package layers"
+type = "layers"
+containers = ["figo"]
+exhaustive = true
+layers = [
+    "cli",
+    "web",
+    "edit | poster",
+    "vector",
+    "figure",
+    "library",
+    "assets",
+    "skills | sources",
+    "session",
+    "planner",
+    "tools",
+    "ask",
+    "canvas",
+    "ocr",
+    "fonts | imagegen | judge | prompt",
+    "utils",
+]
+ignore_imports = [
+    # An OCR text box's position is the canvas's BBox, while the canvas's
+    # measuring reads OCR's text boxes.
+    "figo.ocr -> figo.canvas.geometry",
+]

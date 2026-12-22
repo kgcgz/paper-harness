@@ -1,0 +1,45 @@
+# Built-in styles (docs/design.md §9): one image-prompt fragment each, used
+# only when a run has neither reference images nor favorites. DRAFT:
+# names and fragments await review; example images are not made yet.
+
+[clean-pastel]
+title = "Clean Pastel"
+prompt = """White background; soft pastel fills (light blue, light green, light peach) \
+with one hue per stage; thin dark-gray outlines; square-cornered rectangles; flat, \
+compact, evenly spaced."""
+
+[mono-accent]
+title = "Mono Accent"
+prompt = """Grayscale structure (white, light and mid grays, near-black text) with a \
+single saturated accent color reserved for the paper's contribution; everything else \
+stays neutral."""
+
+[bold-blocks]
+title = "Bold Blocks"
+prompt = """Saturated solid color blocks with white text inside, thick arrows, strong \
+contrast, few large shapes; confident and poster-like but still clean."""
+
+[soft-cards]
+title = "Soft Cards"
+prompt = """White cards with a subtle offset shadow on lightly tinted stage panels; \
+almost no outlines; square corners; calm, modern, product-like."""
+
+[line-art]
+title = "Line Art"
+prompt = """No fills: black and gray lines only on white, thin uniform strokes, \
+classic textbook diagram; emphasis by line weight, not color."""
+
+[iconic]
+title = "Iconic"
+prompt = """Every component carries a small flat icon beside its label; light fills; \
+friendly and pictorial while the structure stays clear."""
+
+[warm-earth]
+title = "Warm Earth"
+prompt = """Muted warm palette (terracotta, sand, olive, warm gray) on white; thin \
+outlines; quiet and refined."""
+
+[cool-tech]
+title = "Cool Tech"
+prompt = """Navy and teal palette with a light gradient only on accent elements; \
+crisp thin lines; precise, engineering feel."""

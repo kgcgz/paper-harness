@@ -1,0 +1,61 @@
+Metadata-Version: 2.4
+Name: figo
+Version: 0.2.0
+Summary: Turn a paper or an idea into an editable SVG method figure, drawn by a coding agent in a checked environment
+Author: Figo Contributors
+License-Expression: Apache-2.0
+Project-URL: Repository, https://github.com/jzx05/PaperHarness
+Project-URL: Documentation, https://github.com/jzx05/PaperHarness/tree/main/docs
+Project-URL: Issues, https://github.com/jzx05/PaperHarness/issues
+Keywords: coding-agent,harness,scientific-figures,method-figure,svg
+Classifier: Development Status :: 2 - Pre-Alpha
+Classifier: Intended Audience :: Science/Research
+Classifier: Operating System :: POSIX :: Linux
+Classifier: Operating System :: MacOS
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.12
+Classifier: Programming Language :: Python :: 3.13
+Classifier: Programming Language :: Python :: 3.14
+Classifier: Topic :: Scientific/Engineering :: Visualization
+Classifier: Typing :: Typed
+Requires-Python: >=3.12
+Description-Content-Type: text/markdown
+Requires-Dist: pydantic>=2.6
+Requires-Dist: httpx>=0.27
+Requires-Dist: tomlkit>=0.15.2
+Provides-Extra: render
+Requires-Dist: playwright>=1.45; extra == "render"
+Provides-Extra: pdf
+Requires-Dist: pymupdf>=2.1; extra == "pdf"
+Requires-Dist: pymupdf4llm>=2.1; extra == "pdf"
+Provides-Extra: latex
+Requires-Dist: pylatexenc>=2.10; extra == "latex"
+Provides-Extra: blueprint
+Requires-Dist: rapidocr>=3; extra == "blueprint"
+Requires-Dist: onnxruntime>=1.17; extra == "blueprint"
+Requires-Dist: pillow>=10; extra == "blueprint"
+Requires-Dist: numpy>=1.26; extra == "blueprint"
+Requires-Dist: opencv-python-headless>=4.8; extra == "blueprint"
+Provides-Extra: library
+Requires-Dist: pyarrow>=15; extra == "library"
+Requires-Dist: pillow>=10; extra == "library"
+Requires-Dist: numpy>=1.26; extra == "library"
+Provides-Extra: poster
+Requires-Dist: segno>=1.6; extra == "poster"
+Provides-Extra: web
+Requires-Dist: fastapi>=0.110; extra == "web"
+Requires-Dist: uvicorn>=0.27; extra == "web"
+Provides-Extra: test
+Requires-Dist: pytest>=8; extra == "test"
+Requires-Dist: pytest-timeout>=2.3; extra == "test"
+Requires-Dist: pytest-cov>=6; extra == "test"
+Requires-Dist: pytest-xdist>=3.6; extra == "test"
+Provides-Extra: dev
+Requires-Dist: figo[test]; extra == "dev"
+Requires-Dist: ruff>=0.6; extra == "dev"
+Requires-Dist: pre-commit>=3.7; extra == "dev"
+Requires-Dist: pyright[nodejs]>=1.1.414; extra == "dev"
+Requires-Dist: poethepoet>=0.37; extra == "dev"
+Requires-Dist: import-linter>=2.3; extra == "dev"
+Provides-Extra: all
+Requires-Dist: figo[blueprint,latex,library,pdf,poster,render,web]; extra == "all"

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "paper-harness",
+  "displayName": "PaperHarness (Figo)",
+  "version": "0.2.0",
+  "description": "Turn papers or ideas into publication-grade method figure blueprints, region-edited visuals, editable SVG/PDF/draw.io diagrams, and conference posters behind hard gates.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Turn this paper or arXiv ID into a publication-quality method figure blueprint",
+    "Reconstruct this figure image into an editable vector SVG, PDF, and draw.io diagram",
+    "Create a one-page academic conference poster PDF from this paper"
+  ],
+  "author": {
+    "name": "kgcgz (adapted from jzx05/PaperHarness)",
+    "url": "https://github.com/jzx05/PaperHarness"
+  },
+  "homepage": "https://jzx05.github.io/figo-site/",
+  "license": "Apache-2.0",
+  "keywords": [
+    "scientific-illustration",
+    "method-figure",
+    "academic-paper",
+    "svg",
+    "drawio",
+    "poster",
+    "figo"
+  ]
+}

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Figo</title>
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<div id="banner" class="banner" role="status" hidden></div>
+
+<header class="top">
+  <span class="brand">Figo</span>
+  <span id="run-status" class="run-status" aria-live="polite"></span>
+  <label class="model">Model
+    <select id="model"><option value="">Loading…</option></select>
+  </label>
+  <span id="pi-state" class="pi-state"></span>
+</header>
+
+<main class="layout">
+  <aside class="projects" aria-label="Projects">
+    <button id="new-toggle" class="primary wide" type="button" aria-expanded="false">New figure</button>
+    <form id="new-form" class="new-form" data-task="figure" hidden>
+      <div class="task-switch" role="radiogroup" aria-label="What to start">
+        <button type="button" role="radio" data-task="figure" aria-checked="true">Figure</button>
+        <button type="button" role="radio" data-task="edit" aria-checked="false">Edit</button>
+        <button type="button" role="radio" data-task="poster" aria-checked="false">Poster</button>
+      </div>
+      <label class="drop" id="drop">
+        <input id="new-file" type="file" accept=".pdf,.md,.txt,.tex,.zip,.tar,.gz,.tgz">
+        <span id="drop-text">Drop a paper PDF or LaTeX archive, or choose one</span>
+      </label>
+      <label><span id="new-input-label">Paper</span>
+        <input id="new-input" type="text" placeholder="arXiv ID, URL, or a path on this machine" autocomplete="off">
+      </label>
+      <label class="figure-only">Or describe the idea
+        <textarea id="new-idea" rows="4" placeholder="What the method does, its parts, and how data flows between them"></textarea>
+      </label>
+      <details class="more figure-only">
+        <summary>More options</summary>
+        <label>Aspect
+          <input id="new-aspect" type="text" placeholder="16:9" autocomplete="off">
+        </label>
+        <label>Style
+          <input id="new-style" type="text" placeholder="One line about the look you want" autocomplete="off">
+        </label>
+      </details>
+      <p id="new-error" class="error-text" role="alert" hidden></p>
+      <button id="new-submit" class="primary wide" type="submit">Start the figure</button>
+    </form>
+    <nav id="project-list" class="project-list" aria-label="Figures"></nav>
+    <footer class="mode">
+      <label class="switch">
+        <input id="auto" type="checkbox">
+        <span>Answer questions automatically</span>
+      </label>
+    </footer>
+  </aside>
+
+  <section class="run" aria-label="Run">
+    <section id="board" class="board collapsed" aria-label="Run progress">
+      <button id="board-line" class="board-line" type="button"></button>
+      <div class="board-body">
+        <div id="board-side" class="board-side">
+          <ol id="board-timeline" class="timeline" aria-label="Stages"></ol>
+          <p id="board-now" class="live" aria-live="polite"></p>
+          <p id="board-clock" class="clock"></p>
+        </div>
+        <div class="board-main">
+          <div id="board-ask" class="board-ask" hidden></div>
+          <figure id="board-hero" class="plate"></figure>
+          <div id="board-strip" class="board-strip" hidden></div>
+          <div id="board-options" class="board-options" hidden></div>
+        </div>
+      </div>
+    </section>
+    <div id="transcript" class="transcript">
+      <p id="empty" class="empty">Start a figure on the left, or continue one. Questions, notes, and every tool call show up here. Type / for commands.</p>
+    </div>
+    <form id="dialog" class="dialog" hidden aria-live="assertive"></form>
+    <form id="composer" class="composer">
+      <div id="command-menu" class="palette" role="listbox" aria-label="Commands" hidden>
+        <div class="palette-list"></div>
+        <div class="palette-keys" aria-hidden="true">
+          <span><kbd>↑</kbd><kbd>↓</kbd> Move</span>
+          <span><kbd>Tab</kbd> Complete</span>
+          <span><kbd>Enter</kbd> Run</span>
+          <span><kbd>Esc</kbd> Close</span>
+        </div>
+      </div>
+      <textarea id="input" rows="2" role="combobox" aria-autocomplete="list" aria-controls="command-menu" aria-expanded="false"
+        placeholder="Message the agent, or type / for commands. Enter sends, Shift+Enter starts a new line."></textarea>
+      <div class="composer-actions">
+        <button class="primary" type="submit">Send</button>
+        <button id="stop" class="danger" type="button" title="Stop the run; the pack is kept">Stop</button>
+      </div>
+    </form>
+  </section>
+
+  <aside class="sidebar" aria-label="Figure">
+    <div class="figure-head">
+      <h2 id="figure-title">No figure selected</h2>
+      <button id="resume" type="button" hidden>Continue this figure</button>
+    </div>
+    <div class="tabs" role="tablist">
+      <button role="tab" data-tab="candidates" aria-selected="true">Candidates</button>
+      <button role="tab" data-tab="trajectory" aria-selected="false">Trajectory</button>
+      <button role="tab" data-tab="files" aria-selected="false">Pack files</button>
+      <button role="tab" data-tab="report" aria-selected="false">Report</button>
+    </div>
+    <div id="panel" class="panel" role="tabpanel"></div>
+  </aside>
+</main>
+
+<dialog id="lightbox" class="lightbox">
+  <form method="dialog"><button class="close" aria-label="Close">Close</button></form>
+  <img alt="">
+  <p class="caption"></p>
+</dialog>
+<div id="toasts" class="toasts" aria-live="polite"></div>
+
+<script src="/static/vendor/marked.min.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

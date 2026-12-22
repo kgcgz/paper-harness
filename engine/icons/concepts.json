@@ -1,0 +1,1291 @@
+[
+  {
+    "concept": "frozen",
+    "words": [
+      "frozen",
+      "snowflake",
+      "fixed weights",
+      "not trained"
+    ],
+    "icons": [
+      "tabler/snowflake",
+      "mdi/snowflake",
+      "fluent-emoji-flat/snowflake"
+    ]
+  },
+  {
+    "concept": "trainable",
+    "words": [
+      "trainable",
+      "flame",
+      "fire",
+      "fine-tuned",
+      "updated"
+    ],
+    "icons": [
+      "tabler/flame",
+      "mdi/fire",
+      "fluent-emoji-flat/fire"
+    ]
+  },
+  {
+    "concept": "neural network",
+    "words": [
+      "neural network",
+      "network",
+      "model",
+      "layers",
+      "deep learning"
+    ],
+    "icons": [
+      "bioicons/neural-network-1",
+      "carbon/machine-learning-model"
+    ]
+  },
+  {
+    "concept": "brain",
+    "words": [
+      "brain",
+      "intelligence",
+      "reasoning",
+      "cognition"
+    ],
+    "icons": [
+      "tabler/brain",
+      "mdi/brain",
+      "fluent-emoji-flat/brain"
+    ]
+  },
+  {
+    "concept": "language model",
+    "words": [
+      "llm",
+      "language model",
+      "chatbot",
+      "assistant",
+      "ai"
+    ],
+    "icons": [
+      "tabler/message-chatbot",
+      "lucide/cpu-ai",
+      "bioicons/ai-head"
+    ]
+  },
+  {
+    "concept": "gpu",
+    "words": [
+      "gpu",
+      "chip",
+      "hardware",
+      "accelerator",
+      "compute"
+    ],
+    "icons": [
+      "tabler/gpu",
+      "carbon/chip",
+      "bioicons/nvidia-gpu"
+    ]
+  },
+  {
+    "concept": "server",
+    "words": [
+      "server",
+      "cluster",
+      "backend",
+      "compute node"
+    ],
+    "icons": [
+      "tabler/server",
+      "mdi/server",
+      "icon-park/data-server"
+    ]
+  },
+  {
+    "concept": "cloud",
+    "words": [
+      "cloud",
+      "online service"
+    ],
+    "icons": [
+      "tabler/cloud",
+      "mdi/cloud",
+      "fluent-emoji-flat/cloud"
+    ]
+  },
+  {
+    "concept": "settings",
+    "words": [
+      "settings",
+      "gear",
+      "configuration",
+      "parameters",
+      "hyperparameters"
+    ],
+    "icons": [
+      "lucide/cog",
+      "mdi/cog",
+      "fluent-emoji-flat/gear"
+    ]
+  },
+  {
+    "concept": "target",
+    "words": [
+      "target",
+      "goal",
+      "objective",
+      "loss"
+    ],
+    "icons": [
+      "tabler/target",
+      "mdi/bullseye-arrow",
+      "fluent-emoji-flat/bullseye"
+    ]
+  },
+  {
+    "concept": "reward",
+    "words": [
+      "reward",
+      "trophy",
+      "score",
+      "win"
+    ],
+    "icons": [
+      "tabler/trophy",
+      "mdi/trophy",
+      "fluent-emoji-flat/trophy"
+    ]
+  },
+  {
+    "concept": "correct",
+    "words": [
+      "correct",
+      "check",
+      "valid",
+      "success",
+      "accept"
+    ],
+    "icons": [
+      "tabler/circle-check",
+      "mdi/check-circle",
+      "fluent-emoji-flat/check-mark-button"
+    ]
+  },
+  {
+    "concept": "wrong",
+    "words": [
+      "wrong",
+      "cross",
+      "invalid",
+      "fail",
+      "reject"
+    ],
+    "icons": [
+      "tabler/circle-x",
+      "mdi/close-circle",
+      "fluent-emoji-flat/cross-mark"
+    ]
+  },
+  {
+    "concept": "warning",
+    "words": [
+      "warning",
+      "alert",
+      "risk",
+      "error"
+    ],
+    "icons": [
+      "carbon/warning-alt",
+      "mdi/alert",
+      "fluent-emoji-flat/warning"
+    ]
+  },
+  {
+    "concept": "lock",
+    "words": [
+      "lock",
+      "privacy",
+      "secure",
+      "encrypted",
+      "padlock"
+    ],
+    "icons": [
+      "tabler/lock",
+      "mdi/lock",
+      "fluent-emoji-flat/locked"
+    ]
+  },
+  {
+    "concept": "safety",
+    "words": [
+      "safety",
+      "shield",
+      "guard",
+      "protection",
+      "defense"
+    ],
+    "icons": [
+      "tabler/shield",
+      "mdi/shield",
+      "fluent-emoji-flat/shield"
+    ]
+  },
+  {
+    "concept": "document",
+    "words": [
+      "document",
+      "paper",
+      "report",
+      "page",
+      "text file"
+    ],
+    "icons": [
+      "carbon/document",
+      "mdi/file-document",
+      "bioicons/document"
+    ]
+  },
+  {
+    "concept": "file",
+    "words": [
+      "file",
+      "data file"
+    ],
+    "icons": [
+      "tabler/file",
+      "mdi/file"
+    ]
+  },
+  {
+    "concept": "folder",
+    "words": [
+      "folder",
+      "directory",
+      "collection"
+    ],
+    "icons": [
+      "tabler/folder",
+      "mdi/folder",
+      "fluent-emoji-flat/file-folder"
+    ]
+  },
+  {
+    "concept": "book",
+    "words": [
+      "book",
+      "knowledge",
+      "textbook",
+      "corpus"
+    ],
+    "icons": [
+      "tabler/book",
+      "lucide/book",
+      "fluent-emoji-flat/books"
+    ]
+  },
+  {
+    "concept": "text",
+    "words": [
+      "text",
+      "prompt",
+      "paragraph",
+      "caption",
+      "instruction"
+    ],
+    "icons": [
+      "lucide/text",
+      "tabler/file-text"
+    ]
+  },
+  {
+    "concept": "table",
+    "words": [
+      "table",
+      "spreadsheet",
+      "tabular data"
+    ],
+    "icons": [
+      "tabler/table",
+      "mdi/table",
+      "icon-park/table"
+    ]
+  },
+  {
+    "concept": "database",
+    "words": [
+      "database",
+      "dataset",
+      "storage",
+      "memory bank",
+      "knowledge base"
+    ],
+    "icons": [
+      "tabler/database",
+      "mdi/database",
+      "bioicons/database-colored"
+    ]
+  },
+  {
+    "concept": "image",
+    "words": [
+      "image",
+      "picture",
+      "photo",
+      "visual input"
+    ],
+    "icons": [
+      "tabler/photo",
+      "mdi/image",
+      "bioicons/image"
+    ]
+  },
+  {
+    "concept": "camera",
+    "words": [
+      "camera",
+      "capture",
+      "sensor",
+      "observation"
+    ],
+    "icons": [
+      "tabler/camera",
+      "mdi/camera",
+      "fluent-emoji-flat/camera"
+    ]
+  },
+  {
+    "concept": "video",
+    "words": [
+      "video",
+      "clip",
+      "frames",
+      "movie"
+    ],
+    "icons": [
+      "tabler/video",
+      "tabler/movie",
+      "icon-park/video-one"
+    ]
+  },
+  {
+    "concept": "audio",
+    "words": [
+      "audio",
+      "sound",
+      "waveform",
+      "speech",
+      "signal"
+    ],
+    "icons": [
+      "tabler/waveform",
+      "mdi/waveform",
+      "lucide/audio-waveform"
+    ]
+  },
+  {
+    "concept": "microphone",
+    "words": [
+      "microphone",
+      "voice",
+      "speech input"
+    ],
+    "icons": [
+      "tabler/microphone",
+      "mdi/microphone",
+      "fluent-emoji-flat/studio-microphone"
+    ]
+  },
+  {
+    "concept": "speaker",
+    "words": [
+      "speaker",
+      "speech output",
+      "volume"
+    ],
+    "icons": [
+      "tabler/volume",
+      "mdi/volume",
+      "fluent-emoji-flat/speaker-high-volume"
+    ]
+  },
+  {
+    "concept": "point cloud",
+    "words": [
+      "point cloud",
+      "lidar",
+      "3d points",
+      "scan"
+    ],
+    "icons": [
+      "tabler/chart-scatter-3d",
+      "mdi/scatter-plot"
+    ]
+  },
+  {
+    "concept": "3d object",
+    "words": [
+      "3d",
+      "cube",
+      "object",
+      "mesh",
+      "shape"
+    ],
+    "icons": [
+      "tabler/cube",
+      "mdi/cube"
+    ]
+  },
+  {
+    "concept": "location",
+    "words": [
+      "location",
+      "map pin",
+      "place",
+      "position"
+    ],
+    "icons": [
+      "tabler/map-pin",
+      "mdi/map-marker"
+    ]
+  },
+  {
+    "concept": "map",
+    "words": [
+      "map",
+      "navigation",
+      "route"
+    ],
+    "icons": [
+      "tabler/map",
+      "mdi/map",
+      "fluent-emoji-flat/world-map"
+    ]
+  },
+  {
+    "concept": "web",
+    "words": [
+      "web",
+      "internet",
+      "globe",
+      "world"
+    ],
+    "icons": [
+      "tabler/globe",
+      "mdi/web",
+      "fluent-emoji-flat/globe-showing-europe-africa"
+    ]
+  },
+  {
+    "concept": "code",
+    "words": [
+      "code",
+      "program",
+      "software",
+      "script"
+    ],
+    "icons": [
+      "tabler/code",
+      "mdi/code-json"
+    ]
+  },
+  {
+    "concept": "terminal",
+    "words": [
+      "terminal",
+      "command line",
+      "shell",
+      "console"
+    ],
+    "icons": [
+      "tabler/terminal-2",
+      "mdi/console",
+      "logos/terminal"
+    ]
+  },
+  {
+    "concept": "bar chart",
+    "words": [
+      "chart",
+      "bar chart",
+      "statistics",
+      "results",
+      "histogram"
+    ],
+    "icons": [
+      "tabler/chart-bar",
+      "mdi/chart-bar",
+      "fluent-emoji-flat/bar-chart"
+    ]
+  },
+  {
+    "concept": "line chart",
+    "words": [
+      "line chart",
+      "curve",
+      "trend",
+      "plot",
+      "performance"
+    ],
+    "icons": [
+      "tabler/chart-line",
+      "mdi/chart-line",
+      "icon-park/chart-line-area"
+    ]
+  },
+  {
+    "concept": "graph",
+    "words": [
+      "graph",
+      "nodes",
+      "edges",
+      "knowledge graph",
+      "network graph"
+    ],
+    "icons": [
+      "mdi/graph",
+      "mdi/graph-outline"
+    ]
+  },
+  {
+    "concept": "hierarchy",
+    "words": [
+      "hierarchy",
+      "tree",
+      "structure",
+      "taxonomy"
+    ],
+    "icons": [
+      "tabler/sitemap",
+      "mdi/sitemap",
+      "tabler/hierarchy"
+    ]
+  },
+  {
+    "concept": "robot",
+    "words": [
+      "robot",
+      "agent",
+      "embodied agent",
+      "bot"
+    ],
+    "icons": [
+      "tabler/robot",
+      "mdi/robot",
+      "fluent-emoji-flat/robot"
+    ]
+  },
+  {
+    "concept": "robot arm",
+    "words": [
+      "robot arm",
+      "manipulator",
+      "grasp",
+      "manipulation"
+    ],
+    "icons": [
+      "lucide/robot-arm",
+      "mdi/robot-industrial"
+    ]
+  },
+  {
+    "concept": "user",
+    "words": [
+      "user",
+      "person",
+      "human",
+      "annotator"
+    ],
+    "icons": [
+      "tabler/user",
+      "mdi/account",
+      "icon-park/user"
+    ]
+  },
+  {
+    "concept": "group",
+    "words": [
+      "group",
+      "people",
+      "team",
+      "crowd",
+      "multi-agent"
+    ],
+    "icons": [
+      "tabler/users",
+      "mdi/account-group"
+    ]
+  },
+  {
+    "concept": "chat",
+    "words": [
+      "chat",
+      "dialogue",
+      "conversation",
+      "message",
+      "response"
+    ],
+    "icons": [
+      "tabler/message",
+      "mdi/chat",
+      "icon-park/message"
+    ]
+  },
+  {
+    "concept": "question",
+    "words": [
+      "question",
+      "query",
+      "ask",
+      "help"
+    ],
+    "icons": [
+      "tabler/help-circle",
+      "mdi/help-circle",
+      "fluent-emoji-flat/red-question-mark"
+    ]
+  },
+  {
+    "concept": "idea",
+    "words": [
+      "idea",
+      "lightbulb",
+      "insight",
+      "hint"
+    ],
+    "icons": [
+      "tabler/bulb",
+      "mdi/lightbulb-on",
+      "fluent-emoji-flat/light-bulb"
+    ]
+  },
+  {
+    "concept": "search",
+    "words": [
+      "search",
+      "retrieval",
+      "magnifier",
+      "lookup",
+      "find"
+    ],
+    "icons": [
+      "tabler/search",
+      "mdi/magnify",
+      "fluent-emoji-flat/magnifying-glass-tilted-left"
+    ]
+  },
+  {
+    "concept": "tool",
+    "words": [
+      "tool",
+      "wrench",
+      "tool use",
+      "api call",
+      "function call"
+    ],
+    "icons": [
+      "tabler/tool",
+      "mdi/tools",
+      "fluent-emoji-flat/hammer-and-wrench"
+    ]
+  },
+  {
+    "concept": "plan",
+    "words": [
+      "plan",
+      "checklist",
+      "todo",
+      "steps",
+      "task list"
+    ],
+    "icons": [
+      "tabler/checklist",
+      "mdi/clipboard-list",
+      "icon-park/checklist"
+    ]
+  },
+  {
+    "concept": "time",
+    "words": [
+      "time",
+      "clock",
+      "step",
+      "timestep",
+      "latency"
+    ],
+    "icons": [
+      "tabler/clock",
+      "mdi/clock",
+      "fluent-emoji-flat/alarm-clock"
+    ]
+  },
+  {
+    "concept": "loop",
+    "words": [
+      "loop",
+      "iterate",
+      "refresh",
+      "cycle",
+      "update",
+      "feedback"
+    ],
+    "icons": [
+      "tabler/refresh",
+      "mdi/sync",
+      "lucide/refresh-cw"
+    ]
+  },
+  {
+    "concept": "puzzle",
+    "words": [
+      "puzzle",
+      "module",
+      "plugin",
+      "component"
+    ],
+    "icons": [
+      "tabler/puzzle",
+      "mdi/puzzle",
+      "fluent-emoji-flat/puzzle-piece"
+    ]
+  },
+  {
+    "concept": "magic",
+    "words": [
+      "magic",
+      "generate",
+      "sparkles",
+      "generative",
+      "creative"
+    ],
+    "icons": [
+      "tabler/sparkles",
+      "mdi/magic-staff",
+      "fluent-emoji-flat/sparkles"
+    ]
+  },
+  {
+    "concept": "filter",
+    "words": [
+      "filter",
+      "funnel",
+      "select",
+      "screening"
+    ],
+    "icons": [
+      "tabler/filter",
+      "mdi/filter",
+      "icon-park/filter"
+    ]
+  },
+  {
+    "concept": "layers",
+    "words": [
+      "layers",
+      "stack",
+      "levels",
+      "multi-layer"
+    ],
+    "icons": [
+      "lucide/layers",
+      "mdi/layers",
+      "icon-park/layers"
+    ]
+  },
+  {
+    "concept": "add",
+    "words": [
+      "add",
+      "plus",
+      "sum",
+      "combine",
+      "concatenate"
+    ],
+    "icons": [
+      "tabler/circle-plus",
+      "mdi/plus-circle",
+      "tabler/plus"
+    ]
+  },
+  {
+    "concept": "eye",
+    "words": [
+      "eye",
+      "vision",
+      "view",
+      "attention",
+      "observe"
+    ],
+    "icons": [
+      "tabler/eye",
+      "mdi/eye",
+      "fluent-emoji-flat/eye"
+    ]
+  },
+  {
+    "concept": "hand",
+    "words": [
+      "hand",
+      "gesture",
+      "touch",
+      "manual"
+    ],
+    "icons": [
+      "lucide/hand",
+      "tabler/hand-grab",
+      "bioicons/hand"
+    ]
+  },
+  {
+    "concept": "game",
+    "words": [
+      "game",
+      "environment",
+      "play",
+      "reinforcement learning"
+    ],
+    "icons": [
+      "tabler/device-gamepad-2",
+      "mdi/controller",
+      "icon-park/gamepad"
+    ]
+  },
+  {
+    "concept": "car",
+    "words": [
+      "car",
+      "vehicle",
+      "autonomous driving",
+      "self-driving"
+    ],
+    "icons": [
+      "tabler/car",
+      "mdi/car",
+      "icon-park/car"
+    ]
+  },
+  {
+    "concept": "drone",
+    "words": [
+      "drone",
+      "uav",
+      "quadcopter"
+    ],
+    "icons": [
+      "tabler/drone",
+      "mdi/quadcopter"
+    ]
+  },
+  {
+    "concept": "browser",
+    "words": [
+      "browser",
+      "website",
+      "web page",
+      "gui"
+    ],
+    "icons": [
+      "tabler/browser",
+      "mdi/application",
+      "icon-park/web-page"
+    ]
+  },
+  {
+    "concept": "phone",
+    "words": [
+      "phone",
+      "smartphone",
+      "mobile",
+      "app"
+    ],
+    "icons": [
+      "lucide/smartphone",
+      "mdi/cellphone",
+      "bioicons/smartphone"
+    ]
+  },
+  {
+    "concept": "computer",
+    "words": [
+      "computer",
+      "laptop",
+      "monitor",
+      "desktop",
+      "screen"
+    ],
+    "icons": [
+      "tabler/device-laptop",
+      "mdi/monitor",
+      "fluent-emoji-flat/laptop"
+    ]
+  },
+  {
+    "concept": "email",
+    "words": [
+      "email",
+      "mail",
+      "envelope",
+      "message"
+    ],
+    "icons": [
+      "tabler/mail",
+      "mdi/email",
+      "fluent-emoji-flat/e-mail"
+    ]
+  },
+  {
+    "concept": "api",
+    "words": [
+      "api",
+      "plug",
+      "interface",
+      "connector",
+      "integration"
+    ],
+    "icons": [
+      "tabler/api",
+      "tabler/plug",
+      "icon-park/api"
+    ]
+  },
+  {
+    "concept": "link",
+    "words": [
+      "link",
+      "chain",
+      "connection",
+      "url"
+    ],
+    "icons": [
+      "tabler/link",
+      "mdi/link",
+      "fluent-emoji-flat/link"
+    ]
+  },
+  {
+    "concept": "molecule",
+    "words": [
+      "molecule",
+      "chemistry",
+      "compound",
+      "drug"
+    ],
+    "icons": [
+      "mdi/molecule",
+      "bioicons/protein-backbone-schematic"
+    ]
+  },
+  {
+    "concept": "atom",
+    "words": [
+      "atom",
+      "physics",
+      "particle"
+    ],
+    "icons": [
+      "tabler/atom",
+      "mdi/atom",
+      "fluent-emoji-flat/atom-symbol"
+    ]
+  },
+  {
+    "concept": "dna",
+    "words": [
+      "dna",
+      "gene",
+      "genome",
+      "sequence"
+    ],
+    "icons": [
+      "tabler/dna",
+      "mdi/dna",
+      "fluent-emoji-flat/dna"
+    ]
+  },
+  {
+    "concept": "cell",
+    "words": [
+      "cell",
+      "biology",
+      "bacteria",
+      "microbe"
+    ],
+    "icons": [
+      "healthicons/egg-cell",
+      "bioicons/simple-cell1",
+      "mdi/bacteria"
+    ]
+  },
+  {
+    "concept": "protein",
+    "words": [
+      "protein",
+      "structure",
+      "folding",
+      "enzyme"
+    ],
+    "icons": [
+      "bioicons/enzyme-blue-3d",
+      "bioicons/protein-10",
+      "bioicons/antibody"
+    ]
+  },
+  {
+    "concept": "microscope",
+    "words": [
+      "microscope",
+      "lab",
+      "imaging",
+      "biology"
+    ],
+    "icons": [
+      "tabler/microscope",
+      "mdi/microscope",
+      "bioicons/microscope"
+    ]
+  },
+  {
+    "concept": "flask",
+    "words": [
+      "flask",
+      "experiment",
+      "lab",
+      "chemistry"
+    ],
+    "icons": [
+      "tabler/flask",
+      "mdi/flask",
+      "bioicons/beaker-red"
+    ]
+  },
+  {
+    "concept": "medicine",
+    "words": [
+      "medicine",
+      "pill",
+      "drug",
+      "treatment"
+    ],
+    "icons": [
+      "tabler/pill",
+      "mdi/pill",
+      "fluent-emoji-flat/pill"
+    ]
+  },
+  {
+    "concept": "medical",
+    "words": [
+      "medical",
+      "health",
+      "heart",
+      "clinical",
+      "hospital"
+    ],
+    "icons": [
+      "lucide/heart-pulse",
+      "tabler/stethoscope",
+      "fluent-emoji-flat/stethoscope"
+    ]
+  },
+  {
+    "concept": "plant",
+    "words": [
+      "plant",
+      "leaf",
+      "agriculture",
+      "ecology"
+    ],
+    "icons": [
+      "tabler/plant",
+      "mdi/leaf",
+      "bioicons/maize-plant"
+    ]
+  },
+  {
+    "concept": "climate",
+    "words": [
+      "climate",
+      "weather",
+      "earth science"
+    ],
+    "icons": [
+      "lucide/thermometer-sun",
+      "mdi/thermometer",
+      "fluent-emoji-flat/thermometer"
+    ]
+  },
+  {
+    "concept": "satellite",
+    "words": [
+      "satellite",
+      "remote sensing",
+      "space"
+    ],
+    "icons": [
+      "tabler/satellite",
+      "lucide/satellite-dish",
+      "fluent-emoji-flat/satellite"
+    ]
+  },
+  {
+    "concept": "openai",
+    "words": [
+      "openai",
+      "gpt",
+      "chatgpt"
+    ],
+    "icons": [
+      "simple-icons/openai",
+      "logos/openai"
+    ]
+  },
+  {
+    "concept": "hugging face",
+    "words": [
+      "hugging face",
+      "huggingface",
+      "transformers"
+    ],
+    "icons": [
+      "simple-icons/huggingface",
+      "logos/hugging-face-icon",
+      "logos/hugging-face"
+    ]
+  },
+  {
+    "concept": "pytorch",
+    "words": [
+      "pytorch",
+      "torch"
+    ],
+    "icons": [
+      "simple-icons/pytorch",
+      "logos/pytorch-icon",
+      "logos/pytorch"
+    ]
+  },
+  {
+    "concept": "tensorflow",
+    "words": [
+      "tensorflow"
+    ],
+    "icons": [
+      "simple-icons/tensorflow",
+      "logos/tensorflow"
+    ]
+  },
+  {
+    "concept": "python",
+    "words": [
+      "python"
+    ],
+    "icons": [
+      "simple-icons/python",
+      "logos/python"
+    ]
+  },
+  {
+    "concept": "meta",
+    "words": [
+      "meta",
+      "llama",
+      "facebook"
+    ],
+    "icons": [
+      "simple-icons/meta",
+      "logos/meta-icon",
+      "fluent-emoji-flat/llama"
+    ]
+  },
+  {
+    "concept": "google",
+    "words": [
+      "google",
+      "gemini",
+      "deepmind"
+    ],
+    "icons": [
+      "simple-icons/google",
+      "simple-icons/googlegemini",
+      "logos/google-gemini"
+    ]
+  },
+  {
+    "concept": "anthropic",
+    "words": [
+      "anthropic",
+      "claude"
+    ],
+    "icons": [
+      "simple-icons/anthropic",
+      "simple-icons/claude",
+      "logos/claude"
+    ]
+  },
+  {
+    "concept": "github",
+    "words": [
+      "github",
+      "repository",
+      "git"
+    ],
+    "icons": [
+      "simple-icons/github",
+      "logos/github-icon"
+    ]
+  },
+  {
+    "concept": "nvidia",
+    "words": [
+      "nvidia",
+      "cuda"
+    ],
+    "icons": [
+      "simple-icons/nvidia",
+      "logos/nvidia"
+    ]
+  },
+  {
+    "concept": "metric",
+    "words": [
+      "metric",
+      "gauge",
+      "dial",
+      "performance",
+      "speed",
+      "meter",
+      "throughput",
+      "score"
+    ],
+    "icons": [
+      "mdi/gauge",
+      "tabler/gauge",
+      "carbon/meter-alt"
+    ]
+  },
+  {
+    "concept": "memory",
+    "words": [
+      "memory",
+      "ram",
+      "cache",
+      "buffer",
+      "store"
+    ],
+    "icons": [
+      "mdi/memory",
+      "mdi/memory-arrow-down"
+    ]
+  },
+  {
+    "concept": "pipeline",
+    "words": [
+      "pipeline",
+      "flow",
+      "process",
+      "stage",
+      "workflow"
+    ],
+    "icons": [
+      "carbon/pipelines"
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+# Virtual environments & Python caches
+engine/.venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Runtime packs, downloaded libraries, user keys & caches
+packs/
+engine/packs/
+engine/library/
+engine/devset/
+engine/cache/
+engine/config.toml
+config.toml
+preferences/preferences.md
+engine/preferences/preferences.md
+engine/preferences/*.png
+.DS_Store
